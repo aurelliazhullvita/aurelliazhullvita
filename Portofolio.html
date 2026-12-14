@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aurellia Zhullvita – Portofolio</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌷</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff0f6;--surface:#ffffff;--ink:#1d2150;--muted:#6b5870;--accent:#ffc83d;--accent-ink:#1d2150;--line:#f3cfe0;--blob:#ffd0e4;--violet:#8d96ff;--pink:#d6168a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14163a;--surface:#1d2050;--ink:#eef0ff;--muted:#a9aedb;--accent:#ffc83d;--accent-ink:#14163a;--line:#32377a;--blob:#2b3070;--violet:#8d96ff}}
+:root[data-theme="dark"]{--bg:#14163a;--surface:#1d2050;--ink:#eef0ff;--muted:#a9aedb;--accent:#ffc83d;--accent-ink:#14163a;--line:#32377a;--blob:#2b3070;--violet:#8d96ff}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 24px}
+
+/* Navbar */
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px 22px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+nav b{font:800 20px "Bricolage Grotesque",sans-serif}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:var(--pink)}nav a:hover{color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) nav a:not(:hover){color:#ff6ec4}}
+:root[data-theme="dark"] nav a:not(:hover){color:#ff6ec4}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:72px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(32px,4.4vw,46px);font-weight:800;letter-spacing:-.02em}
+.hero p.role{font:700 clamp(13px,1.5vw,15px)/1.4 "Bricolage Grotesque",sans-serif;margin:14px 0 12px;white-space:nowrap;color:var(--pink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero p.role{color:#ff6ec4}}
+:root[data-theme="dark"] .hero p.role{color:#ff6ec4}
+.hero p.lead{color:var(--muted);max-width:56ch;margin:0 0 28px}
+.btn{display:inline-block;padding:9px 18px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;border:2px solid var(--ink);margin:0 10px 10px 0}
+.btn.main{background:var(--pink);color:#fff;border-color:var(--pink)}
+.photo{aspect-ratio:1;border-radius:46% 54% 50% 50%/55% 45% 55% 45%;background:var(--blob);display:grid;place-items:center;position:relative;max-width:380px;justify-self:center;width:100%}
+.photo::after{content:"";position:absolute;right:8%;bottom:6%;width:15%;aspect-ratio:1;border-radius:50%;background:var(--accent)}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
+.hero .btn{vertical-align:top}
+button.btn{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--ink);font:600 14px/1.65 "Instrument Sans",system-ui,sans-serif;cursor:pointer}
+button.btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* Judul section */
+section{padding:72px 0}
+.sec-title{margin-bottom:34px}
+.sec-title h2{font-size:clamp(32px,5vw,50px);font-weight:800;letter-spacing:-.02em;line-height:1;text-transform:uppercase;margin:0}
+.sec-title p{font:600 clamp(17px,2.2vw,22px)/1.2 "Bricolage Grotesque",sans-serif;color:var(--muted);margin:6px 0 0}
+.sec-title p.sec-desc{font:400 17px/1.6 "Instrument Sans",sans-serif;margin:14px 0 0;max-width:none;white-space:nowrap}
+
+/* 1. About */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.about p{margin:0 0 16px;max-width:60ch}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:12px;align-content:start}
+.facts li{background:var(--surface);border-radius:18px;padding:16px 20px;display:flex;justify-content:space-between;gap:16px;border:1px solid var(--line)}
+.facts span{color:var(--muted);text-align:right}
+
+/* 2. Toolkit */
+#keahlian .wrap{max-width:1180px}
+.toolkit{display:grid;gap:18px}
+.tk{display:grid;grid-template-columns:270px 1fr;background:var(--surface);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.tk:nth-child(1){--tk:var(--accent);--tk-ink:var(--accent-ink)}
+.tk:nth-child(2){--tk:var(--pink);--tk-ink:#fff}
+.tk:nth-child(3){--tk:var(--ink);--tk-ink:var(--bg)}
+.tk-head{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;padding:26px 28px;background:var(--tk);color:var(--tk-ink)}
+.tk-ico{width:54px;height:54px;border-radius:16px;background:var(--tk-ink);color:var(--tk);display:grid;place-items:center;transform:rotate(-6deg)}
+.tk-ico svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tk-head h3{font-size:21px}
+.tk-head small{font-size:13px;font-weight:600;opacity:.8}
+.chips{display:flex;flex-wrap:wrap;align-content:center;gap:10px;list-style:none;margin:0;padding:26px 28px}
+.chips li{padding:7px 16px;border-radius:999px;background:transparent;border:1.5px solid var(--tk);font-size:14px;font-weight:500}
+
+/* 3. Selected work */
+#proyek .wrap{max-width:1360px}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:30px}
+.filters button{font:600 15px "Instrument Sans",sans-serif;padding:10px 20px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.filters button:hover{border-color:var(--ink)}
+.filters button[aria-pressed="true"]{background:var(--pink);border-color:var(--pink);color:#fff}
+.projects{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.card[hidden]{display:none}
+.card .thumb{position:relative;min-height:180px;background:var(--blob);overflow:hidden;line-height:0}
+.card .thumb:has(img){min-height:0;background:none}
+.card .thumb img{position:relative;z-index:1;display:block;width:100%;height:auto;vertical-align:top}
+.card .thumb .ph{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:14px;z-index:0}
+.badge{display:block;margin-bottom:8px;color:var(--muted);font:600 13px "Instrument Sans",sans-serif;letter-spacing:.08em}
+.badge b{font:800 30px/1 "Bricolage Grotesque",sans-serif;color:var(--pink);letter-spacing:-.02em;margin-right:2px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .badge b{color:#ff6ec4}}
+:root[data-theme="dark"] .badge b{color:#ff6ec4}
+.card .body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{margin:0 0 16px;color:var(--muted);font-size:15.5px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:auto 0 0;padding:0}
+.tags li{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.tags li,.tags li.alt{background:var(--pink);border-color:var(--pink);color:#fff}
+.card{border-radius:22px}
+.card .body{padding:16px 18px 20px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{font-size:14px;line-height:1.55;-webkit-line-clamp:3;margin-bottom:14px}
+.tags{gap:6px}
+.tags li{font-size:12px;padding:4px 10px}
+/* Judul & deskripsi kartu seragam */
+.card h3{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.2em}
+.card p{min-height:4.65em}
+#projModal .pm-body p{white-space:pre-line}
+
+/* Gambar proyek seragam + bisa diklik */
+.card .thumb{aspect-ratio:16/10;min-height:0;background:var(--blob);cursor:zoom-in}
+.card .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .3s}
+.card .thumb:hover img{transform:scale(1.04)}
+.card .thumb::after{content:"Klik untuk detail";position:absolute;right:10px;bottom:10px;z-index:2;padding:4px 10px;border-radius:999px;background:var(--surface);color:var(--ink);font:600 12px/1.4 "Instrument Sans",sans-serif;opacity:0;transition:opacity .2s}
+.card .thumb:hover::after,.card .thumb:focus-visible::after{opacity:1}
+
+/* Pop-up detail proyek */
+dialog#projModal{width:min(960px,94vw);max-height:92vh;padding:0;border:0;border-radius:24px;background:var(--surface);color:var(--ink);overflow:auto}
+dialog#projModal::backdrop{background:rgba(10,12,40,.85)}
+#projModal .close{position:fixed;top:16px;right:16px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:#1d2150;font:700 22px/1 sans-serif;cursor:pointer}
+#projModal .pm-img{background:var(--blob);max-height:62vh;overflow:auto}
+#projModal .pm-img img{display:block;width:100%;height:auto;max-height:62vh;object-fit:contain;cursor:zoom-in}
+#projModal .pm-img img.full{max-height:none;cursor:zoom-out}
+#projModal .pm-img:empty{display:none}
+#projModal .pm-body{padding:24px 28px 30px}
+#projModal .pm-body h3{font-size:clamp(20px,3vw,28px);margin-bottom:12px}
+#projModal .pm-body p{margin:0 0 18px;color:var(--muted);font-size:16px}
+#projModal .pm-body .tags{margin:0}
+
+/* 4 & 6. Timeline */
+.tl-group{font:700 18px "Instrument Sans",sans-serif;margin:0 0 22px}
+.timeline{border-left:3px solid var(--line);margin-left:6px}
+.item{position:relative;padding:0 0 34px 28px}
+.item:last-child{padding-bottom:0}
+.item::before{content:"";position:absolute;left:-10px;top:7px;width:17px;height:17px;border-radius:50%;background:var(--accent);border:3px solid var(--bg)}
+.item h3{font-size:22px;font-weight:700}
+.item .meta{color:var(--muted);font-size:15px;margin:2px 0 8px}
+.item ul{margin:0;padding-left:20px;max-width:64ch}
+
+/* Tautan dokumen pendukung (Ijazah) */
+.doc-link{display:inline-flex;align-items:center;gap:7px;margin-top:10px;font-size:13px;font-weight:600;color:var(--pink);text-decoration:underline;text-underline-offset:3px}
+.doc-link svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.doc-link:hover{color:var(--ink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .doc-link:not(:hover){color:#ff6ec4}}
+:root[data-theme="dark"] .doc-link:not(:hover){color:#ff6ec4}
+
+/* 5. Sertifikat */
+#sertifikat .sec-title{position:relative}
+.cert-total{position:absolute;top:0;right:0;display:flex;align-items:baseline;gap:8px;padding:10px 18px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font:600 14px "Instrument Sans",sans-serif;color:var(--muted)}
+.cert-total b{font:800 28px/1 "Bricolage Grotesque",sans-serif;color:var(--pink)}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.cert{background:var(--surface);border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
+.cert .thumb{position:relative;display:block;width:100%;aspect-ratio:16/10;padding:0;border:0;background:var(--blob);cursor:zoom-in;overflow:hidden}
+.cert .thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .3s}
+.cert .thumb:hover img{transform:scale(1.04)}
+.cert-badge{position:absolute;top:12px;left:12px;z-index:2;padding:5px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--muted);font:600 13px "Instrument Sans",sans-serif;letter-spacing:.06em}
+.cert-badge b{font:800 16px/1 "Bricolage Grotesque",sans-serif;color:var(--pink)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cert-total b,:root:not([data-theme="light"]) .cert-badge b{color:#ff6ec4}}
+:root[data-theme="dark"] .cert-total b,:root[data-theme="dark"] .cert-badge b{color:#ff6ec4}
+.cert .info{padding:20px 22px 24px}
+.cert h3{font-size:20px;margin-bottom:6px}
+.cert p{margin:0;color:var(--muted);font-size:15px}
+.cert .view{margin-top:14px;padding:0;border:0;background:none;color:var(--ink);font:600 16px "Instrument Sans",sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+
+/* Zoom sertifikat */
+/* Bentuk kartu sertifikat bervariasi (berulang tiap 3 kartu) */
+.cert:nth-child(3n+1){border-radius:64px 16px 64px 16px}
+.cert:nth-child(3n+2){border-radius:150px 150px 26px 26px}
+.cert:nth-child(3n+3){border-radius:16px 64px 16px 64px}
+.cert:nth-child(3n+2) .cert-badge{left:50%;transform:translateX(-50%);top:18px}
+.cert:nth-child(3n+2) .info{text-align:center}
+dialog#lightbox{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:auto}
+dialog#lightbox::backdrop{background:rgba(10,12,40,.85)}
+#lightbox img{display:block;max-width:92vw;max-height:86vh;margin:auto;border-radius:12px;cursor:zoom-in}
+#lightbox img.full{max-width:none;max-height:none;cursor:zoom-out}
+#lightbox .close{position:fixed;top:16px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:var(--accent);color:#1d2150;font:700 22px/1 sans-serif;cursor:pointer}
+
+/* 7. Kontak */
+.connect{display:grid;grid-template-columns:1fr 1.5fr;gap:40px;align-items:start}
+.connect .text p{margin:0 0 16px;max-width:46ch;color:var(--muted)}
+.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:32px;display:grid;gap:24px}
+.contact-row{display:flex;gap:16px;align-items:flex-start}
+.contact-row svg{width:24px;height:24px;flex:none;margin-top:8px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.contact-row small{display:block;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.contact-row a{font-weight:600;font-size:16px;text-decoration:none;overflow-wrap:anywhere}
+.contact-row a:hover{text-decoration:underline}
+.contact-card .btn{justify-self:start;margin:0}
+
+/* Footer */
+footer{background:var(--pink);color:#fff;padding:44px 0 28px;font-size:15px}
+.foot{display:grid;grid-template-columns:1fr auto auto;gap:32px;align-items:center}
+.foot b{display:block;font:700 18px "Bricolage Grotesque",sans-serif}
+.foot p{margin:4px 0 0;opacity:.85}
+.foot ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+.foot a{color:inherit;text-decoration:none}
+.foot a:hover{color:var(--accent)}
+.social{display:flex;gap:16px}
+.social svg{width:22px;height:22px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.copy{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.35);opacity:.9;font-size:14px}
+
+/* Pop-up CV */
+body:has(#cvModal[open]){overflow:hidden}
+#cvModal{width:min(1180px,94vw);max-height:92vh;padding:0;border:0;border-radius:8px;background:var(--bg);color:var(--ink);overflow:auto}
+#cvModal::backdrop{background:rgba(10,12,40,.7)}
+.cv-head,.cv-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:0 36px;border-bottom:1px solid var(--line)}
+.cv-head{padding-top:24px;padding-bottom:24px}
+.cv-head h2{font-size:clamp(20px,3vw,30px);font-weight:500}
+.cv-round{width:48px;height:48px;flex:none;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.cv-round:hover{border-color:var(--ink)}
+.cv-bar svg,.cv-head svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cv-bar{flex-wrap:wrap}
+.cv-tabs{display:flex;gap:24px}
+.cv-tabs button{padding:32px 0 24px;border:0;border-bottom:2px solid transparent;background:none;color:var(--muted);font:500 15px "Instrument Sans",sans-serif;cursor:pointer}
+.cv-tabs button[aria-selected="true"]{color:var(--pink);border-bottom-color:var(--pink)}
+.cv-actions{display:flex;align-items:center;gap:20px;padding:14px 0}
+.cv-actions a{display:flex;align-items:center;gap:16px;text-decoration:none;font-weight:600;font-size:14px}
+.cv-actions a span{border-bottom:1px solid var(--line);padding-bottom:4px}
+.cv-body{padding:52px 52px 44px}
+.cv-body[hidden]{display:none}
+.cv-body h1{font-size:clamp(32px,5vw,52px);font-weight:500}
+.cv-body p.cv-role{margin:12px 0;color:var(--pink);font-size:16px}
+.cv-contact{display:flex;flex-wrap:wrap;gap:6px 24px;list-style:none;margin:0;padding:0 0 28px;border-bottom:2px solid var(--pink);color:var(--muted);font-size:14px}
+.cv-body h3{margin:34px 0 18px;padding-bottom:14px;border-bottom:1px solid var(--line);color:var(--pink);font:700 13px "Instrument Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.cv-body p,.cv-body ul{color:var(--muted);font-size:15px}
+.cv-body p{margin:0 0 10px}
+.cv-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+.cv-row span{color:var(--muted);font-size:14px}
+.cv-body h4{margin:0;font-size:17px}
+.cv-body .cv-place{color:var(--pink)}
+.cv-doc{display:block;width:100%;height:65vh;min-height:360px;border:1px solid var(--line);background:#202124}
+#cvDoc{padding:40px 40px 18px}
+.cv-body p.cv-note{margin:28px 0 0;font-size:14px}
+.cv-round[hidden]{display:none}
+.cv-dl{display:inline-flex;align-items:center;gap:10px;padding:11px 20px;border-radius:999px;border:0;background:var(--pink);color:#fff;font:600 14px "Instrument Sans",system-ui,sans-serif;cursor:pointer}
+.cv-dl svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.cv-dl:hover{filter:brightness(1.08)}
+@media (max-width:600px){
+.cv-head,.cv-bar{padding-left:20px;padding-right:20px}
+.cv-body,#cvDoc{padding:28px 20px}
+}
+@media print{
+body.printing-cv>*:not(#cvModal){display:none!important}
+body.printing-cv #cvModal{display:block;position:static;width:100%;max-width:none;max-height:none;overflow:visible}
+body.printing-cv .cv-head,body.printing-cv .cv-bar,body.printing-cv #cvSummary,body.printing-cv #cvDoc{display:none}
+body.printing-cv[data-print="cvSummary"] #cvSummary{display:block;padding:0}
+body.printing-cv[data-print="cvDoc"] #cvDoc{display:block;margin:0 auto;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+/* CV gaya klasik (kertas putih + bingkai biru) */
+#cvDoc{background:#fff;color:#111;max-width:780px;margin:28px auto;padding:28px 34px;border:4px solid #2f6fc0;font:400 13.5px/1.5 Arial,Helvetica,sans-serif}
+#cvDoc .cv-top{display:flex;gap:22px;align-items:flex-start;margin-bottom:14px}
+#cvDoc .cv-photo{width:110px;height:140px;flex:none;object-fit:cover;object-position:center 12%;border:0;background:#fff;display:block}
+#cvDoc h1{margin:0 0 4px;font:700 22px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.02em;text-transform:uppercase;color:#111}
+#cvDoc p.cv-role{margin:0 0 6px;font:700 13.5px/1.4 Arial,Helvetica,sans-serif;color:#111}
+#cvDoc .cv-contact{display:block;margin:0;padding:0;border:0;color:#666;font-size:13px;line-height:1.6}
+#cvDoc .cv-contact li{display:block}
+#cvDoc h3{margin:14px 0 6px;padding:0 0 2px;border-bottom:1.5px solid #111;color:#111;font:700 13px/1.4 Arial,Helvetica,sans-serif;letter-spacing:0;text-transform:uppercase}
+#cvDoc p,#cvDoc ul{color:#111;font-size:13px}
+#cvDoc p{margin:0 0 6px}
+#cvDoc p.cv-sum{text-align:justify}
+#cvDoc ul{margin:4px 0 6px;padding-left:22px}
+#cvDoc .cv-row{display:flex;justify-content:space-between;gap:12px}
+#cvDoc .cv-row h4,#cvDoc .cv-row span{margin:0;font:700 13.5px/1.5 Arial,Helvetica,sans-serif;color:#111}
+#cvDoc .cv-place{font-weight:700;color:#111}
+#cvDoc .cv-sub{color:#111}
+@media (max-width:600px){
+  #cvDoc{margin:12px;padding:20px 16px}
+  #cvDoc .cv-top{flex-direction:column}
+}
+
+/* Ringkasan profil: satu lembar */
+#cvSummary{padding:32px 28px 40px}
+#cvSummary .sheet{background:#fff;color:#222;max-width:794px;margin:0 auto;padding:46px 54px 50px;border-top:9px solid var(--pink);border-radius:4px;box-shadow:0 10px 40px rgba(0,0,0,.28);font:400 14px/1.65 "Instrument Sans",Arial,sans-serif}
+#cvSummary .sheet h1{margin:0 0 8px;text-align:center;color:#000;font:700 clamp(24px,4.2vw,34px)/1.15 Arial,Helvetica,sans-serif;letter-spacing:0;text-transform:uppercase}
+#cvSummary .sheet p.sh-line{margin:0;text-align:center;color:#000;font:400 15px/1.55 Arial,Helvetica,sans-serif}
+#cvSummary .sheet p.sh-line a{color:#000;text-decoration:underline;text-underline-offset:2px}
+#cvSummary .sheet p.sh-line:last-of-type{margin-bottom:10px}
+#cvSummary .sheet h2{display:flex;align-items:center;gap:12px;margin:24px 0 10px;color:#1d2150;font:800 12.5px "Bricolage Grotesque",sans-serif;letter-spacing:.16em;text-transform:uppercase}
+#cvSummary .sheet h2::after{content:"";flex:1;height:1.5px;background:var(--line)}
+#cvSummary .sheet p{margin:0 0 8px;color:#333;font-size:14px}
+#cvSummary .sheet p.sh-justify{text-align:justify}
+#cvSummary .sh-row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+#cvSummary .sh-row b{color:#111;font-size:14.5px}
+#cvSummary .sh-row span{color:#666;font-size:13px;white-space:nowrap}
+#cvSummary .sh-sub{color:var(--pink)!important;font-weight:600}
+#cvSummary .sheet ul{margin:6px 0 4px;padding-left:20px;color:#333;font-size:14px}
+#cvSummary .sheet li{margin-bottom:3px}
+#cvSummary .sh-skill{display:grid;grid-template-columns:96px 1fr;gap:4px 14px;margin:0}
+#cvSummary .sh-skill dt{color:#1d2150;font-weight:700}
+#cvSummary .sh-skill dd{margin:0 0 6px;color:#333}
+@media (max-width:600px){#cvSummary{padding:14px 10px 24px}#cvSummary .sheet{padding:28px 22px 32px}#cvSummary .sh-row{flex-direction:column;gap:0}#cvSummary .sh-skill{grid-template-columns:1fr}#cvSummary .sh-skill dd{margin-bottom:10px}}
+@media print{body.printing-cv #cvSummary .sheet{box-shadow:none;max-width:none;margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+/* Responsif (taruh di paling bawah) */
+@media (max-width:1100px){.projects{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:900px){.projects{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){
+.sec-title p.sec-desc{white-space:normal}
+.hero .wrap,.about,.connect{grid-template-columns:1fr}
+.hero{padding-top:40px}
+.hero p.role{white-space:normal}
+.photo{max-width:260px;order:-1}
+section{padding:52px 0}
+.tk,.projects{grid-template-columns:1fr}
+.foot{grid-template-columns:1fr;gap:20px}
+.foot ul{flex-wrap:wrap}
+.cert-total{position:static;display:inline-flex;margin-top:14px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- Kumpulan ikon -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+<symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+<symbol id="i-terminal" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="M6 9l3 3-3 3M12 15h5"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4M15 14c.2-1 .7-1.7 1.5-2.5A6 6 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5A4.6 4.6 0 0 1 9 14"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+<symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3 21l1.65-4.8A9 9 0 1 1 8 19.4L3 21z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.3-2-1-.9.7c-.8-.3-1.7-1.2-2-2l.7-.9-1-2L9 9.5z"/></symbol>
+<symbol id="i-youtube" viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></symbol>
+</svg>
+
+<nav><div class="wrap"><b>Aurellia Zhullvita Amanullah</b>
+<ul>
+<li><a href="#tentang">Tentang</a></li>
+<li><a href="#keahlian">Keahlian</a></li>
+<li><a href="#proyek">Proyek</a></li>
+<li><a href="#pengalaman">Pengalaman</a></li>
+<li><a href="#sertifikat">Sertifikat</a></li>
+<li><a href="#pendidikan">Pendidikan</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul></div></nav>
+
+<header class="hero"><div class="wrap">
+<div>
+<h1>HELLO,<br>I'M Aurellia</h1>
+<p class="role">Web Developer · Data Enthusiast · Analisis &amp; Pengolahan Data</p>
+<p class="lead">Memiliki ketertarikan pada teknologi, ketertarikan pada Web Development, Pengolahan Data, dan Teknologi Informasi. Memiliki pengalaman dalam membangun aplikasi web dan analisis data.
+Terampil bekerja secara terstruktur, cepat beradaptasi dengan teknologi baru, serta memiliki kemampuan problem solving dan kerja sama tim yang baik. Siap memberikan kontribusi maksimal di lingkungan kerja profesional.
+Saya terbiasa bekerja secara terstruktur, suka mempelajari teknologi baru, dan senang berdiskusi dalam tim.</p>
+<a class="btn main" href="#proyek">Lihat portofolio</a><a class="btn main" href="#kontak">Hubungi saya</a><button type="button" class="btn main" id="cvOpen">Lihat CV <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></button>
+</div>
+<div class="photo"><img src="foto.png" alt="Foto Aurellia"></div>
+</div></header>
+
+<!-- 1. GET TO KNOW ME -->
+<section id="tentang"><div class="wrap">
+<div class="sec-title"><h2>Get to know me</h2></div>
+<div class="about">
+<div>
+<p>Ketertarikan saya pada teknologi dimulai dari rasa penasaran bagaimana sebuah aplikasi bisa bekerja dari balik layar. Di bangku kuliah Teknik Informatika, saya mendalami web development dan pengolahan data, lalu menerapkannya lewat proyek akademik dan magang instansi.</p>
+<p>Saya senang bekerja secara terstruktur, nyaman mempelajari teknologi baru, dan suka berdiskusi dalam tim. Bagi saya, hasil kerja yang baik adalah yang rapi, bermanfaat, dan mudah digunakan orang lain.</p>
+</div>
+<ul class="facts">
+<li>Pendidikan <span>S1 Teknik Informatika</span></li>
+<li>Universitas <span>Trunodjoyo Madura</span></li>
+<li>Fokus <span>Web Development & Data</span></li>
+<li>Status <span>Fresh graduate 2026</span></li>
+</ul></div></div></section>
+
+<!-- 2. MY TOOLKIT -->
+<section id="keahlian"><div class="wrap">
+<div class="sec-title"><h1>My toolkit</h1><p>Skills &amp; expertise</p></div>
+<div class="toolkit">
+
+<article class="tk">
+<div class="tk-head"><div class="tk-ico"><svg aria-hidden="true"><use href="#i-terminal"/></svg></div><h3>Technical skills</h3><small>13 keahlian</small></div>
+<ul class="chips">
+<li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>PHP</li><li>SQL</li><li>MySQL</li><li>Python</li><li>Analisis Data</li><li>Data Visualization</li><li>Machine Learning</li><li>Natural Language Processing</li><li>UI/UX Design</li>
+</ul>
+</article>
+
+<article class="tk">
+<div class="tk-head"><div class="tk-ico"><svg aria-hidden="true"><use href="#i-layers"/></svg></div><h3>Tools &amp; platforms</h3><small>13 tools</small></div>
+<ul class="chips">
+<li>Visual Studio Code</li><li>GitHub</li><li>CodeIgniter</li><li>Jira</li><li>Microsoft Excel</li><li>Google Colab</li><li>Jupyter Notebook</li><li>Streamlit</li><li>Figma</li><li>MATLAB</li><li>PowerDesigner</li><li>Power BI</li><li>ClickUp</li>
+</ul>
+</article>
+
+<article class="tk">
+<div class="tk-head"><div class="tk-ico"><svg aria-hidden="true"><use href="#i-bulb"/></svg></div><h3>Soft skills</h3><small>6 keahlian</small></div>
+<ul class="chips">
+<li>Problem Solving</li><li>Teamwork</li><li>Adaptability</li><li>Organized</li><li>Communication</li><li>Collaboration</li>
+</ul>
+</article>
+
+</div></div></section>
+
+<!-- 3. SELECTED WORK -->
+<section id="proyek"><div class="wrap">
+<div class="sec-title"><h1>Selected work</h1><p>My portfolio</p>
+<p class="sec-desc">Kumpulan project web development dan analisis data yang telah saya kerjakan.</p></div>
+
+<div class="filters" role="group" aria-label="Filter proyek">
+<button type="button" data-filter="all" aria-pressed="true">Semua proyek</button>
+<button type="button" data-filter="web" aria-pressed="false">Web Developer</button>
+<button type="button" data-filter="uiux" aria-pressed="false">UI/UX Design</button>
+<button type="button" data-filter="data" aria-pressed="false">Data Analysis</button>
+<button type="button" data-filter="ml" aria-pressed="false">Machine Learning</button>
+<button type="button" data-filter="nlp" aria-pressed="false">Natural Language Processing</button>
+</div>
+
+<div class="projects">
+
+<article class="card" data-cat="data web">
+<div class="thumb"><span class="ph">Tambahkan gambar proyek</span><img src="analisis-bigdata.png" alt="Web Analisis Big Data untuk COVID-19" onerror="this.remove()"><span class="badge">01 / 03</span></div>
+<div class="body"><h3>Web Analisis Big Data untuk COVID&#8209;19</h3>
+<p>Menyajikan visualisasi data persebaran COVID-19 di Indonesia melalui pemetaan geografis untuk memberikan gambaran distribusi kasus berdasarkan wilayah secara informatif dan mudah dipahami.</p>
+<ul class="tags"><li>Data Analysis</li><li class="alt">Data Visualization</li></ul></div>
+</article>
+
+<article class="card" data-cat="web">
+<div class="thumb"><span class="ph">Search Engine Pencarian Buku Sederhana</span><img src="Search Engine Pencarian Buku Sederhana.png" alt="Judul Proyek 2" onerror="this.remove()"><span class="badge">02 / 03</span></div>
+<div class="body"><h3>Online Book Search & Recommendation System</h3>
+<p>Aplikasi berbasis web yang dirancang untuk memudahkan pengguna dalam mencari, menemukan, dan menjelajahi berbagai rekomendasi buku. Dilengkapi dengan fitur pencarian buku serta pengaturan jumlah rekomendasi yang ditampilkan, aplikasi ini menyediakan tampilan informasi buku secara interaktif dan memudahkan pengguna dalam menemukan bacaan sesuai minat.</p>
+<ul class="tags"><li class="alt">Natural Language Processing</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">Polres Bangkalan News Portal Development</span><img src="Polres Bangkalan News Portal Development.png" alt="Judul Proyek 3" onerror="this.remove()"><span class="badge">03 / 03</span></div>
+<div class="body"><h3>Polres Bangkalan News Portal Development</h3>
+<p>Proyek pengembangan website portal berita Polres Bangkalan yang bertujuan menyediakan media informasi dan publikasi kegiatan kepolisian kepada masyarakat. Website ini dilengkapi dengan berbagai fitur, seperti halaman berita, indeks berita, galeri, video, agenda, forum, serta informasi profil instansi. 
+   Pengembangan proyek ini memberikan pengalaman dalam membangun dan mengelola website sebagai sarana penyampaian informasi digital yang informatif dan mudah diakses..</p>
+<ul class="tags"><li>Web Developer</li><li class="alt">UI/UX Design</li></ul></div>
+</article>
+
+<article class="card" data-cat="web">
+<div class="thumb"><span class="ph">Pengembangan Website Statis dengan Manajemen Proyek Modern</span><img src="Pengembangan Website Statis dengan Manajemen Proyek Modern.jpeg" alt="Judul Proyek 4" onerror="this.remove()"><span class="badge">04 / 07</span></div>
+<div class="body"><h3>Pengembangan Website Statis dengan Manajemen Proyek Modern</h3>
+<p>mengembangkan sebuah website statis bertema kecantikan menggunakan teknologi modern. Menggunakan tools seperti Jira untuk manajemen proyek, GitHub untuk kolaborasi kode, serta Netlify untuk hosting dan deployment,menciptakan website dengan struktur rapi dan tampilan menarik. 
+  Proyek ini tidak hanya meningkatkan pemahaman tentang pengembangan web menggunakan HTML, CSS, dan JavaScript, tetapi juga memperkuat kemampuan kerja sama dalam mengelola alur kerja digital secara profesional. Secara keseluruhan, proyek ini memberikan pengalaman berharga dalam penerapan konsep manajemen proyek perangkat lunak yang efisien, 
+  menghasilkan website yang fungsional, responsif, dan siap diakses oleh pengguna secara online.</p>
+<ul class="tags"><li class="alt">Web Developer</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">makeup-imk.png</span><img src="makeup-imk.png" alt="Judul Proyek 5" onerror="this.remove()"><span class="badge">05 / 07</span></div>
+<div class="body"><h3>website rekomendasi makeup untuk pemula</h3>
+<p>Pengembangan website rekomendasi makeup secara mandiri, mencakup perancangan UI/UX dan front-end untuk memudahkan pengguna menemukan produk sesuai kebutuhan yang di pilih.</p>
+<ul class="tags"><li>UI/UX Design</li><li>Web Developer</li></ul></div>
+</article>
+
+<article class="card" data-cat="web">
+<div class="thumb"><span class="ph">asrama-utm.pngk</span><img src="asrama-utm.png" alt="Judul Proyek 6" onerror="this.remove()"><span class="badge">06 / 07</span></div>
+<div class="body"><h3>Website Management System di Asrama Mahasiswa Universitas Trunodjoyo</h3>
+<p>Website Management System pada Asrama Mahasiswa merupakan website yang mendigitalisasi absensi dan otomatis merekap hasil absensi yang telah dilakukan pada setiap kegiatan yang diadakan oleh Asrama Mahasiswa dengan menggunakan teknologi Qr-Code. Selain itu kami mengembangkan website ini yang dapat melakukan keputusan untuk dilakukannya evaluasi pada warga Asrama Mahasiswa setiap semester, 
+  dalam hal ini Sistem Pendukung Keputusan (SPK) yang dibuat harapannya dapat mempermudah pengurus dalam melakukan keputusan. Tujuan kami membangun website ini untuk membantu, mempermudah, dan memudahkan warga atau pengurus Asrama Mahasiswa dalam melakukan menejemen dalam setiap kegiatan.</p>
+<ul class="tags"><li class="alt">Web Developer</li><li>UI/UX Design</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">Treats by zhullvita's</span><img src="toko kue-imk.png" alt="Judul Proyek 7" onerror="this.remove()"><span class="badge">07 / 07</span></div>
+<div class="body"><h3>website toko kue sederhana</h3>
+<p>Pengembangan website rekomendasi kue secara mandiri, mencakup perancangan UI/UX dan front-end untuk memudahkan pengguna menemukan produk sesuai kebutuhan yang di pilih.</p>
+<ul class="tags"><li>UI/UX Design</li><li>Web Developer</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">Website Resmi Desa Brakas Dejeh</span><img src="web-kkn.png" alt="Judul Proyek 8" onerror="this.remove()"><span class="badge">07 / 08</span></div>
+<div class="body"><h3>Website Resmi Desa Brakas Dejeh</h3>
+<p>Pengembangan website resmi Desa Brakas Dejeh sebagai media informasi dan publikasi digital untuk memperkenalkan profil, potensi, kegiatan, serta informasi pelayanan desa. Proyek ini bertujuan mendukung transformasi digital desa dan meningkatkan kemudahan akses informasi bagi masyarakat.</p>
+<ul class="tags"><li>Data Analysis</li><li>Web Developer</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">PENGEMBANGAN SISTEM INFORMASI E-TOURISM UNTUK PENCARIAN AKOMODASI DAN REKOMENDASI WISATA DI WILAYAH YOGYAKARTA</span><img src="jogja-rpl.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">08 / 09</span></div>
+<div class="body"><h3>Pengembangan Sistem Informasi E-TOURISM Untuk Pencarian Akomodasi dan Rekomendasi Wisata di Wilayah Yogyakarta</h3>
+<p>sebuah platform informasi dan rekomendasi wisata, akomodasi, dan kuliner di Yogyakarta. Sistem ini merupakan solusi inovatif yang dikembangkan untuk menyediakan informasi yang terintegrasi dan efisien bagi para wisatawan.
+Sistem ini dirancang untuk memberikan informasi lengkap mengenai destinasi wisata, kuliner, dan akomodasi di Yogyakarta, termasuk deskripsi tempat, galeri foto, petunjuk arah, rekomendasi destinasi berikutnya serta ulasan dari pengguna lain.</p>
+<ul class="tags"><li>UI/UX Design</li><li>Web Developer</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">Cinema Ticket Booking Website</span><img src="Cinema Ticket Booking Website.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>Cinema Ticket Booking Website.</h3>
+<p>Pengembangan website pemesanan tiket bioskop yang memungkinkan pengguna melihat daftar film, memilih jadwal tayang, menentukan kursi, serta melihat informasi harga tiket melalui antarmuka yang interaktif dan responsif.</p>
+<ul class="tags"><li>Web Developer</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">Mobile Banking Interface Design</span><img src="Mobile Banking Interface Design.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>Mobile Banking Interface Design</h3>
+<p>Perancangan antarmuka aplikasi mobile banking yang mencakup halaman beranda, fitur transfer antarbank, serta riwayat transaksi. Proyek ini berfokus pada kemudahan navigasi, penyajian informasi keuangan, dan pengalaman pengguna dalam melakukan transaksi digital.</p>
+<ul class="tags"><li>UI/UX Design</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">Customer Segmentation Dashboard</span><img src="Customer Segmentation Dashboard.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>Customer Segmentation Dashboard</h3>
+<p>Membuat dashboard Excel interaktif untuk memantau pendapatan, laba, produk terlaris, wilayah, dan tren bulanan, menggunakan data simulasi.Customer Data Analysis & Segmentation
+Menganalisis perilaku 4.324 pelanggan ritel online dengan metode RFM dan K-Means, lalu menyajikan 4 segmen pelanggan dalam dashboard interaktif. Menemukan bahwa 16,3% pelanggan menyumbang 64,6% pendapatan.
+Python, pandas, scikit-learn, JavaScript ·</p>
+<ul class="tags"><li>Data Analysis</li><li>Data Visualization</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">Food Delivery Mobile App</span><img src="Food Delivery Mobile App.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>Food Delivery Mobile App</h3>
+<p>Food Delivery Mobile App (UI/UX Design)
+Merancang prototipe interaktif 7 layar untuk aplikasi pesan antar makanan, mencakup pencarian restoran, pemilihan menu, keranjang, checkout, dan status pesanan.</p>
+<ul class="tags"><li>UI/UX Design</li><li>Web Developer</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">Job Portal & Recruitment Management System</span><img src="jobconnect.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>Job Portal & Recruitment Management System</h3>
+<p>Developed a full-stack recruitment platform that connects job seekers with companies. Implemented multi-role authentication, job listings, application tracking, company management, and recruitment dashboards using Node.js and MySQL.</p>
+<ul class="tags"><li>Node.js</li><li>UI/UX Design</li><li>Web Developer</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">klasifikasi obesitas menggunakan Machine Learning, dengan dataset Obesity Dataset dan notebook Python</span><img src="klasifikasi obesitas menggunakan Machine Learning, dengan dataset Obesity Dataset dan notebook Python.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>klasifikasi obesitas menggunakan Machine Learning, dengan dataset Obesity Dataset dan notebook Python</h3>
+<p>Mengembangkan proyek klasifikasi obesitas menggunakan algoritma Machine Learning dengan memanfaatkan Obesity Dataset dan Python. Proyek ini berfokus pada pengolahan data, analisis karakteristik dataset, serta penerapan model klasifikasi untuk memprediksi kategori obesitas berdasarkan sejumlah atribut individu.</p>
+<ul class="tags"><li>Data Analytics</li><li>Machine Learning</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">Dashboard Analisis Penjualan UMKM</span><img src="Dashboard Analisis Penjualan UMKM.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>Dashboard Analisis Penjualan UMKM</h3>
+<p>Membangun dashboard analisis penjualan UMKM dengan Python, SQL, dan Power BI menggunakan 9.131 transaksi simulasi, untuk memantau penjualan, keuntungan, produk terlaris, dan tren bulanan.</p>
+<ul class="tags"><li>Data Analytics</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">klasifikasi bunga Iris </span><img src="klasifikasi bunga Iris.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>klasifikasi bunga Iris</h3>
+<p>program ini mengajari komputer mengenali jenis bunga Iris (setosa, versicolor, atau virginica) dari 4 ukuran bunga, yaitu panjang dan lebar kelopak (sepal) serta mahkota (petal).
+  cara kerjanya : Data: 150 bunga yang sudah diketahui jenisnya, diambil dari dataset bawaan scikit-learn.
+Split data: 80% data dipakai untuk melatih model dan 20% untuk mengujinya. Data uji berfungsi seperti soal ujian yang belum pernah dilihat model.
+Model: KNN menebak jenis bunga dengan melihat 5 bunga yang ukurannya paling mirip. Decision Tree menebak lewat serangkaian pertanyaan ya/tidak, misalnya "apakah petal length kurang dari 2,5?".
+Evaluasi: akurasi dihitung dari berapa persen tebakan yang benar pada data uji. Confusion matrix menunjukkan bunga jenis mana yang tertukar.
+Prediksi: model terbaik dipakai untuk menebak bunga baru.Hasil: KNN 100% dan Decision Tree 93,33%. Akurasi setinggi ini wajar karena dataset Iris memang kecil dan mudah dipisahkan.
+</p>
+<ul class="tags"><li>Machine Learning</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">regresi prediksi harga rumah</span><img src="regresi prediksi harga rumah.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>regresi prediksi harga rumah</h3>
+<p>Project ini membangun model untuk memprediksi harga rumah (dalam juta Rupiah) berdasarkan luas tanah, luas bangunan, jumlah kamar, dan jarak ke pusat kota.Jenis masalah: Regresi (supervised learning).
+Dataset: 500 data rumah sintetis yang dibuat otomatis dengan Python (NumPy dan Pandas) untuk keperluan latihan.Metode:Data dibagi menjadi 80% data latih dan 20% data uji.
+Model yang digunakan adalah Linear Regression dan Random Forest Regressor.Evaluasi memakai R² (koefisien determinasi) dan MAE (Mean Absolute Error), serta grafik harga asli vs prediksi.
+Hasil: Linear Regression memperoleh R² 0,993 dengan MAE sekitar Rp 47 juta. Random Forest memperoleh R² 0,978 dengan MAE sekitar Rp 83 juta.
+Kesimpulan: Linear Regression paling cocok karena data dibuat dengan hubungan linear. Pada data nyata, hasilnya mungkin berbeda dan perlu diuji ulang.</p>
+<ul class="tags"><li>Machine Learning</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">klasifikasi teks deteksi SMS spam berbahasa Indonesia </span><img src="klasifikasi teks deteksi SMS spam berbahasa Indonesia.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>klasifikasi teks deteksi SMS spam berbahasa Indonesia</h3>
+<p>Project ini membangun model machine learning untuk mendeteksi apakah sebuah pesan berbahasa Indonesia termasuk spam atau bukan spam, berdasarkan kata-kata yang ada di dalam pesan.
+Jenis masalah: Klasifikasi teks (supervised learning).
+Dataset: 50 pesan buatan sendiri (25 spam dan 25 bukan spam).
+Metode:
+Data dibagi menjadi 80% data latih dan 20% data uji.
+Teks diubah menjadi angka dengan TF-IDF.
+Model yang digunakan adalah Naive Bayes dan Logistic Regression.
+Evaluasi memakai akurasi, classification report, dan confusion matrix.
+Hasil: Kedua model mencapai akurasi 100% pada data uji, dan model dapat memprediksi pesan baru dengan benar.
+Kesimpulan: Kata-kata seperti "gratis", "klik", "hadiah", dan "pinjaman" menjadi ciri kuat pesan spam sehingga mudah dikenali model.</p>
+<ul class="tags"><li class="alt">Machine Learning</li></ul></div>
+</article>
+
+<article class="card" data-cat="data">
+<div class="thumb"><span class="ph">clustering segmentasi pelanggan dengan K-Means</span><img src="clustering segmentasi pelanggan dengan K-Means.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
+<div class="body"><h3>clustering segmentasi pelanggan dengan K-Means.</h3>
+<p>Project ini membangun model machine learning untuk mengelompokkan pelanggan toko ke dalam beberapa segmen berdasarkan pendapatan tahunan dan skor belanja, tanpa menggunakan label.
+Jenis masalah: Clustering (unsupervised learning).
+Dataset: 300 data pelanggan sintetis yang dibuat otomatis dengan Python (NumPy dan Pandas).
+Metode:
+Data dinormalisasi dengan StandardScaler.
+Jumlah cluster terbaik dicari dengan silhouette score (k = 2 sampai 7).
+Pelanggan dikelompokkan dengan algoritma K-Means.
+Hasil divisualisasikan dalam grafik sebaran beserta pusat tiap cluster.
+Hasil: Jumlah cluster terbaik adalah 4 dengan silhouette score 0,753. Keempat segmen itu adalah pendapatan rendah-hemat, rendah-boros, tinggi-hemat, dan tinggi-boros, masing-masing berisi 75 pelanggan.
+Kesimpulan: K-Means berhasil memisahkan pelanggan ke dalam segmen yang jelas, sehingga bisa dipakai untuk menentukan strategi pemasaran yang berbeda untuk tiap kelompok.</p>
+<ul class="tags"><li>Machine Learning</li></ul></div>
+</article>
+
+<article class="card" data-cat="data web">
+<div class="thumb"><span class="ph">Tambahkan gambar proyek</span><img src="Analisis Sentimen Ulasan Produk Berbahasa Indonesia.png" alt="Analisis Sentimen Ulasan Produk Berbahasa Indonesia" onerror="this.remove()"><span class="badge">01 / 03</span></div>
+<div class="body"><h3>Analisis Sentimen Ulasan Produk Berbahasa Indonesia</h3>
+<p>Proyek ini merupakan analisis sentimen menggunakan algoritma Linear Support Vector Machine (SVM) dan Logistic Regression untuk mengklasifikasikan data teks ke dalam kategori sentimen positif dan negatif. Proyek ini menerapkan pembobotan kata menggunakan TF-IDF serta mengevaluasi performa model melalui Confusion Matrix. Selain itu, proyek ini menganalisis kata-kata yang paling berpengaruh terhadap hasil klasifikasi menggunakan koefisien Logistic Regression.</p>
+<ul class="tags"><li>Machine Learning</li><li class="alt">Natural Language Processing</li></ul></div>
+</article>
+
+<article class="card" data-cat="data web">
+<div class="thumb"><span class="ph">Tambahkan gambar proyek</span><img src="Chatbot FAQ Akademik NLP.png" alt="Chatbot FAQ Akademik Berbahasa Indonesia" onerror="this.remove()"><span class="badge">01 / 03</span></div>
+<div class="body"><h3>Chatbot FAQ Akademik Berbahasa Indonesia</h3>
+<p>Membangun chatbot FAQ akademik berbahasa Indonesia menggunakan Python, TF-IDF, dan cosine similarity dengan akurasi 86,1% pada data uji simulasi.Chatbot yang menjawab pertanyaan mahasiswa seputar KRS, UKT, cuti, skripsi, dan layanan kampus lainnya. Pertanyaan diproses dengan normalisasi kata gaul, penghapusan stopword, dan stemming, lalu dicocokkan dengan topik FAQ menggunakan TF-IDF dan cosine similarity. Akurasi top-1 mencapai 86,1% pada 36 pertanyaan uji, dan seluruh pertanyaan di luar topik berhasil ditolak. Datanya fiktif dan ditulis sendiri.</p>
+<ul class="tags"><li class="alt">Natural Language Processing</li></ul></div>
+</article>
+
+<article class="card" data-cat="data web">
+<div class="thumb"><span class="ph">Tambahkan gambar proyek</span><img src="Named Entity Recognition (NER) Berita Berbahasa Indonesia dengan CRF.png" alt="Named Entity Recognition (NER) Berita Berbahasa Indonesia dengan CRF" onerror="this.remove()"><span class="badge">01 / 03</span></div>
+<div class="body"><h3>Named Entity Recognition (NER) Berita Berbahasa Indonesia dengan CRF</h3>
+<p>NER Berita Berbahasa Indonesia (CRF) adalah program yang membaca kalimat berita lalu menandai nama orang, organisasi, lokasi, tanggal, dan nominal uang secara otomatis. Modelnya CRF, dibandingkan dengan baseline pencocokan kamus. Hasilnya micro F1 0,836 untuk CRF dan 0,282 untuk kamus pada data uji yang namanya belum pernah dilihat model. Datanya sintetis buatan sendiri.</p>
+<ul class="tags"><li>Natural Language Processing</li><li class="alt">Machine Learning</li></ul></div>
+</article>
+
+<article class="card" data-cat="data web">
+<div class="thumb"><span class="ph">Pencarian Kalimat Sumber untuk Deteksi Plagiarisme Berbahasa Indonesia</span><img src="Pencarian Kalimat Sumber untuk Deteksi Plagiarisme Berbahasa Indonesia.png" alt="Pencarian Kalimat Sumber untuk Deteksi Plagiarisme Berbahasa Indonesia" onerror="this.remove()"><span class="badge">01 / 03</span></div>
+<div class="body"><h3>Pencarian Kalimat Sumber untuk Deteksi Plagiarisme Berbahasa Indonesia</h3>
+<p>Sistem NLP yang menemukan kalimat asli di dalam korpus dari sebuah kalimat yang sudah disamarkan (typo, sinonim, buang kata, acak urutan, parafrase berat). Enam metode kemiripan dibandingkan: Jaccard, BM25, TF-IDF kata, TF-IDF karakter, LSA, dan Hibrida. TF-IDF karakter terbaik dengan Top-1 0,981 dan MRR 0,988. Datanya sintetis, jadi hasilnya perlu diuji ulang pada teks nyata.</p>
+<ul class="tags"><li class="alt">Natural Language Processing</li></ul></div>
+</article>
+
+<!-- Tambah proyek baru dengan menyalin <article class="card"> di atas; nomor "1 / total" otomatis -->
+
+</div></div></section>
+
+<!-- 4. THE JOURNEY -->
+<section id="pengalaman">
+  <div class="wrap">
+    <div class="sec-title">
+      <h1>THE JOURNEY</h1>
+      <p>Experience</p>
+    </div>
+    <div class="timeline">
+      <div class="item">
+        <h3>Pengembangan Sistem Informasi Berita Polres Bangkalan</h3>
+        <div class="meta">Januari - Februari 2025</div>
+        <ul>
+          <li>Merancang dan mengembangkan TBNews Polres Bangkalan, sebuah sistem informasi manajemen berita dan publikasi berbasis web untuk meningkatkan transparansi informasi kepolisian kepada masyarakat.</li>
+          <li>Menggunakan PHP, Framework CodeIgniter (CI), dan MySQL untuk membangun fitur backend dan frontend yang dinamis, termasuk sistem manajemen berita, kategori, galeri foto/video (playlist), agenda, dan area unduh dokumen.</li>
+          <li>Mengimplementasikan sistem kontrol hak akses berbasis peran (Role-Based Access Control / Users Modul) untuk membedakan otorisasi antara Admin, Kontributor, dan Visitor/Masyarakat.</li>
+          <li>Merancang struktur basis data relasional secara komprehensif (CDM &amp; PDM) serta mengoptimalkan fitur moderasi komentar dan pencarian berita secara real-time.</li>
+        </ul>
+      </div>
+      <!-- Tambahkan pengalaman lain di sini dengan <div class="item"> baru -->
+    </div>
+  </div>
+</section>
+
+<!-- 5. CONTINUOUS LEARNING -->
+<section id="sertifikat"><div class="wrap">
+<div class="sec-title"><h1>Continuous learning</h1><p>Certificates &amp; achievements</p>
+<p class="sec-desc">Seluruh sertifikat yang ditampilkan adalah dokumen asli sebagai bukti pelatihan, pembelajaran, dan pencapaian saya.</p>
+<div class="cert-total"><b id="certCount">0</b> sertifikat</div></div>
+<div class="certs">
+
+<article class="cert">
+<button class="thumb" data-zoom="CCNA Switching Routing and Wireless Essentials certificate.jpg" data-alt="Sertifikat Nama Sertifikat 1"><img src="CCNA Switching Routing and Wireless Essentials certificate.jpg" alt="Sertifikat Nama Sertifikat 1" loading="lazy"></button>
+<div class="info"><h3>CCNA Switching Routing and Wireless Essentials certificate</h3><p>Cisco Networking Academy · 2024</p>
+<button class="view" data-zoom="CCNA Switching Routing and Wireless Essentials certificate.jpg" data-alt="Sertifikat Nama Sertifikat 1">Lihat sertifikat</button></div>
+</article>
+
+<article class="cert">
+<button class="thumb" data-zoom="certificate-DQLABFREECLASS.jpg" data-alt="Sertifikat Nama Sertifikat 2"><img src="certificate-DQLABFREECLASS.jpg" alt="Sertifikat Nama Sertifikat 2" loading="lazy"></button>
+<div class="info"><h3>Certificate DQLABFREECLASS</h3><p>DQLab · 2024</p>
+<button class="view" data-zoom="certificate-DQLABFREECLASS.jpg" data-alt="Sertifikat Nama Sertifikat 2">Lihat sertifikat</button></div>
+</article>
+
+<article class="cert">
+<button class="thumb" data-zoom="sertifikat toefl aurel.jpg" data-alt="Sertifikat Nama Sertifikat 3"><img src="sertifikat toefl aurel.jpg" alt="Sertifikat Nama Sertifikat 3" loading="lazy"></button>
+<div class="info"><h3>Test of English for Academic purposes (TEAP)</h3><p>Test of English for Academic purposes (TEAP) · 2026</p>
+<button class="view" data-zoom="sertifikat toefl aurel.jpg" data-alt="Sertifikat Nama Sertifikat 3">Lihat sertifikat</button></div>
+</article>
+
+<article class="cert">
+<button class="thumb" data-zoom="Certificate-Nasional Internet Of Things.jpg" data-alt="Sertifikat Nama Sertifikat 4"><img src="Certificate-Nasional Internet Of Things.jpg" alt="Sertifikat Nama Sertifikat 4" loading="lazy"></button>
+<div class="info"><h3> Certificate Nasional Internet Of Things</h3><p>MAESTRO ACADEMY · 2026</p>
+<button class="view" data-zoom="Certificate-Nasional Internet Of Things.jpg" data-alt="Sertifikat Nama Sertifikat 4">Lihat sertifikat</button></div>
+</article>
+
+<article class="cert">
+<button class="thumb" data-zoom="Excel Course Basic to Advanced.jpg" data-alt="Sertifikat Nama Sertifikat 5"><img src="Excel Course Basic to Advanced.jpg" alt="Sertifikat Nama Sertifikat 5" loading="lazy"></button>
+<div class="info"><h3>Excel Course Basic to Advanced </h3><p>mindluster · 2026</p>
+<button class="view" data-zoom="Excel Course Basic to Advanced.jpg" data-alt="Sertifikat Nama Sertifikat 5">Lihat sertifikat</button></div>
+</article>
+
+<article class="cert">
+<button class="thumb" data-zoom="Python Programming Language Course.jpg" data-alt="Sertifikat Nama Sertifikat 6"><img src="Python Programming Language Course.jpg" alt="Sertifikat Nama Sertifikat 6" loading="lazy"></button>
+<div class="info"><h3>Python Programming Language Course</h3><p>mindluster · 2026</p>
+<button class="view" data-zoom="Python Programming Language Course.jpg" data-alt="Sertifikat Nama Sertifikat 6">Lihat sertifikat</button></div>
+</article>
+
+<!-- Tambah sertifikat baru dengan menyalin <article class="cert"> di atas; total & nomor otomatis -->
+
+</div></div></section>
+
+<!-- 6. ACADEMIC FOUNDATION -->
+<section id="pendidikan"><div class="wrap">
+<div class="sec-title"><h1>Academic foundation</h1><p>Education</p></div>
+<div class="timeline">
+<div class="item"><h3>Universitas Trunodjoyo Madura</h3><div class="meta">Bachelor's Degree (S1) · Informatics Engineering · Graduation year 2026</div>
+<ul><li>Academic focus: Web Developer, Data Enthusiast, Analisis &amp; Pengolahan Data.</li></ul>
+<a class="doc-link" href="Ijazah%20Aurellia%20Zhullvita%20Amanullah.pdf" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-file"/></svg>Ijazah tersedia sebagai dokumen pendukung (PDF, data sensitif disamarkan)</a></div>
+</div></div></section>
+
+<!-- 7. LET'S CONNECT -->
+<section id="kontak"><div class="wrap"><div class="connect">
+<div class="text">
+<div class="sec-title"><h1>Let's connect</h1><p>Let's build something meaningful.</p></div>
+<p>I am open to employment opportunities, internships, and collaborations in web development, data processing, and information technology.</p>
+<p>If you have a project or a vacancy in mind, please do not hesitate to contact me. I would welcome the conversation ✨</p>
+</div>
+<div class="contact-card">
+<div class="contact-row"><svg aria-hidden="true"><use href="#i-mail"/></svg>
+<div><small>Email</small><a href="mailto:zhullvitaurellia@gmail.com">zhullvitaurellia@gmail.com</a></div></div>
+<div class="contact-row"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>
+<div><small>LinkedIn</small><a href="https://www.linkedin.com/in/aurelliazhullvita/" target="_blank" rel="noopener">https://www.linkedin.com/in/aurelliazhullvita/</a></div></div>
+<div class="contact-row"><svg aria-hidden="true"><use href="#i-github"/></svg>
+<div><small>GitHub</small><a href="https://github.com/aurelliazhullvita" target="_blank" rel="noopener">https://github.com/aurelliazhullvita</a></div></div>
+<div class="contact-row"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+<div><small>WhatsApp</small><a href="https://wa.me/6285233406129" target="_blank" rel="noopener">+62 852-3340-6129</a></div></div>
+<div class="contact-row"><svg aria-hidden="true"><use href="#i-youtube"/></svg>
+<div><small>YouTube</small><a href="https://www.youtube.com/@axyraxeichyl" target="_blank" rel="noopener">https://www.youtube.com/@axyraxeichyl</a></div></div>
+
+</div>
+</div></div></section>
+
+<footer><div class="wrap">
+<div class="foot">
+<div><b>Aurellia Zhullvita Amanullah</b><p>Dirancang &amp; dikembangkan dengan sepenuh hati</p></div>
+<ul>
+<li><a href="#">Beranda</a></li>
+<li><a href="#tentang">Tentang</a></li>
+<li><a href="#proyek">Proyek</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+<div class="social">
+<a href="https://www.linkedin.com/in/aurelliazhullvita/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+<a href="https://github.com/aurelliazhullvita" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a>
+<a href="mailto:zhullvitaurellia@gmail.com" aria-label="Email"><svg aria-hidden="true"><use href="#i-mail"/></svg></a>
+<a href="https://wa.me/6285233406129" target="_blank" rel="noopener" aria-label="WhatsApp"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+<a href="https://www.youtube.com/@axyraxeichyl" target="_blank" rel="noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="#i-youtube"/></svg></a>
+</div>
+</div>
+<div class="copy">© 2026 Aurellia Zhullvita Amanullah. Hak cipta dilindungi.</div>
+</div></footer>
+
+<!-- Pop-up zoom sertifikat -->
+<dialog id="lightbox" aria-label="Pratinjau sertifikat">
+<button class="close" aria-label="Tutup">×</button>
+<img src="" alt="">
+</dialog>
+
+<!-- Pop-up detail proyek -->
+<dialog id="projModal" aria-label="Detail proyek">
+<button class="close" aria-label="Tutup">×</button>
+<div class="pm-img"></div>
+<div class="pm-body"></div>
+</dialog>
+
+<!-- Pop-up CV -->
+<dialog id="cvModal" aria-labelledby="cvTitle">
+<div class="cv-head"><h2 id="cvTitle">Curriculum vitae — Aurellia Zhullvita Amanullah</h2>
+<button type="button" class="cv-round" id="cvClose" aria-label="Tutup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+<div class="cv-bar">
+<div class="cv-tabs" role="tablist">
+<button type="button" role="tab" data-tab="cvSummary" aria-selected="true">Ringkasan profil</button>
+<button type="button" role="tab" data-tab="cvDoc" aria-selected="false">Dokumen asli</button>
+</div>
+<div class="cv-actions">
+<a id="cvDrive" href="https://drive.google.com/" target="_blank" rel="noopener"><span>Buka CV di Drive</span></a>
+<button type="button" class="cv-round" id="cvPrint" aria-label="Cetak / unduh Ringkasan profil" title="Cetak / unduh Ringkasan profil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V3h12v6M6 18H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-2M6 14h12v7H6z"/></svg></button>
+</div></div>
+
+<div class="cv-body" id="cvSummary" role="tabpanel">
+<article class="sheet">
+  <h1>Aurellia Zhullvita Amanullah</h1>
+  <p class="sh-line">zhullvitaurellia@gmail.com | (+62) 852-3340-6129</p>
+  <p class="sh-line"><a href="https://www.linkedin.com/in/aurelliazhullvita/" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://github.com/aurelliazhullvita" target="_blank" rel="noopener">GitHub</a></p>
+
+  <h2>Ringkasan profil</h2>
+  <p class="sh-justify">Fresh Graduate S1 Teknik Informatika, Universitas Trunodjoyo Madura. Memiliki ketertarikan pada Web Development, Pengolahan Data, dan Teknologi Informasi, serta pengalaman dalam membangun aplikasi web dan analisis data. Terampil bekerja secara terstruktur, cepat beradaptasi dengan teknologi baru, serta memiliki kemampuan problem solving, komunikasi, dan kerja sama tim yang baik. Siap memberikan kontribusi maksimal di lingkungan kerja profesional.</p>
+
+  <h2>Pengalaman</h2>
+  <div class="sh-row"><b>Pengembang Web (Magang) — Polres Bangkalan</b><span>Jan 2025 – Feb 2025</span></div>
+  <ul>
+    <li>Merancang dan mengembangkan TBNews Polres Bangkalan, sistem informasi manajemen berita dan publikasi berbasis web.</li>
+    <li>Membangun fitur backend dan frontend dengan PHP, CodeIgniter, dan MySQL: manajemen berita, kategori, galeri foto/video, agenda, dan unduh dokumen.</li>
+    <li>Menerapkan Role-Based Access Control untuk Admin, Kontributor, dan Visitor.</li>
+    <li>Merancang basis data relasional (CDM &amp; PDM) serta mengoptimalkan moderasi komentar dan pencarian berita real-time.</li>
+  </ul>
+
+  <h2>Pendidikan</h2>
+  <div class="sh-row"><b>Universitas Trunodjoyo Madura</b><span>Lulus 2026</span></div>
+  <p class="sh-sub">S1 Teknik Informatika</p>
+
+  <h2>Keahlian</h2>
+  <dl class="sh-skill">
+    <dt>Teknis</dt><dd>HTML, CSS, JavaScript, Node.js, PHP, SQL, MySQL, Python, Analisis Data, Data Visualization, Machine Learning, Natural Language Processing, UI/UX Design</dd>
+    <dt>Tools</dt><dd>Visual Studio Code, GitHub, CodeIgniter, Jira, Microsoft Excel, Google Colab, Jupyter Notebook, Streamlit, Figma, MATLAB, PowerDesigner, Power BI, ClickUp</dd>
+    <dt>Soft skill</dt><dd>Problem Solving, Teamwork, Adaptability, Organized, Communication, Collaboration</dd>
+  </dl>
+</article>
+</div>
+
+<div class="cv-body" id="cvDoc" role="tabpanel" hidden>
+<div class="cv-top">
+  <img class="cv-photo" src="foto-formal.jpg" alt="Foto formal Aurellia" onerror="this.remove()">
+  <div>
+    <h1>Aurellia Zhullvita Amanullah</h1>
+    <p class="cv-role">Fresh Graduate S1 Teknik Informatika (S.Kom)</p>
+    <ul class="cv-contact"><li>zhullvitaurellia@gmail.com</li><li>+62 852-3340-6129</li></ul>
+  </div>
+</div>
+
+<h3>Ringkasan Profil</h3>
+<p class="cv-sum">Fresh Graduate S1 Teknik Informatika, Universitas Trunodjoyo Madura. Memiliki ketertarikan pada Web Development, Pengolahan Data, dan Teknologi Informasi, serta pengalaman dalam membangun aplikasi web dan analisis data. Terampil bekerja secara terstruktur, cepat beradaptasi dengan teknologi baru, serta memiliki kemampuan problem solving, komunikasi, dan kerja sama tim yang baik. Siap memberikan kontribusi maksimal di lingkungan kerja profesional.</p>
+
+<h3>Pendidikan</h3>
+<div class="cv-row"><h4>Universitas Trunodjoyo Madura</h4><span>Lulus 2026</span></div>
+<p class="cv-sub">S1 Teknik Informatika</p>
+
+<h3>Pengalaman Kerja</h3>
+<div class="cv-row"><h4>Polres Bangkalan</h4><span>Jan 2025 – Feb 2025</span></div>
+<p class="cv-place">Pengembang Web (Magang)</p>
+<ul>
+<li>Merancang dan mengembangkan TBNews Polres Bangkalan, sistem informasi manajemen berita dan publikasi berbasis web.</li>
+<li>Membangun fitur backend dan frontend dengan PHP, CodeIgniter, dan MySQL: manajemen berita, kategori, galeri foto/video, agenda, dan unduh dokumen.</li>
+<li>Menerapkan Role-Based Access Control untuk Admin, Kontributor, dan Visitor.</li>
+<li>Merancang basis data relasional (CDM &amp; PDM) serta mengoptimalkan moderasi komentar dan pencarian berita real-time.</li>
+</ul>
+
+<h3>Kemampuan Teknis</h3>
+<p>HTML | CSS | JavaScript | Node.js | PHP | SQL | MySQL | Python | Analisis Data | Data Visualization | Machine Learning | Natural Language Processing | UI/UX Design</p>
+
+<h3>Tools</h3>
+<p>Visual Studio Code | GitHub | CodeIgniter | Jira | Microsoft Excel | Google Colab | Jupyter Notebook | Streamlit | Figma | MATLAB | PowerDesigner | Power BI | ClickUp</p>
+
+<h3>Soft Skill</h3>
+<p>Problem Solving | Teamwork | Adaptability | Organized | Communication | Collaboration</p>
+</div>
+</dialog>
+
+<script>
+/* Pop-up CV */
+/* Isi dengan ID file di Google Drive (bagian di antara /d/ dan /view pada link).
+   Satu ID untuk Ringkasan profil, satu ID untuk Dokumen asli. */
+const CV_DRIVE={cvSummary:'',cvDoc:''};
+/* Cadangan jika ID Drive belum diisi: file PDF di folder yang sama dengan index.html */
+const CV_FILE={cvSummary:'cv-ringkasan.pdf',cvDoc:'cv-asli.pdf'};
+function updateDriveLink(tab){
+  const a=document.getElementById('cvDrive');
+  const id=CV_DRIVE[tab];
+  a.href=id?'https://drive.google.com/file/d/'+id+'/view':CV_FILE[tab];
+  a.title=tab==='cvDoc'?'Buka dokumen asli':'Buka ringkasan profil';
+}
+updateDriveLink('cvSummary');
+const cv=document.getElementById('cvModal');
+const cvTabs=cv.querySelectorAll('[data-tab]');
+document.getElementById('cvOpen').addEventListener('click',()=>{cv.showModal();cv.scrollTop=0;});
+document.getElementById('cvClose').addEventListener('click',()=>cv.close());
+cv.addEventListener('click',e=>{if(e.target===cv)cv.close();});
+cvTabs.forEach(t=>t.addEventListener('click',()=>{
+  cvTabs.forEach(x=>{
+    x.setAttribute('aria-selected',String(x===t));
+    document.getElementById(x.dataset.tab).hidden=x!==t;
+  });
+  updateDriveLink(t.dataset.tab);
+  {const l=t.dataset.tab==='cvDoc'?'Cetak / unduh Dokumen asli':'Cetak / unduh Ringkasan profil';const pb=document.getElementById('cvPrint');pb.setAttribute('aria-label',l);pb.title=l;}
+}));
+document.getElementById('cvPrint').addEventListener('click',()=>{
+  const active=cv.querySelector('[data-tab][aria-selected="true"]').dataset.tab;
+  const oldTitle=document.title;
+  document.title='CV Aurellia Zhullvita - '+(active==='cvDoc'?'Dokumen Asli':'Ringkasan Profil');
+  cv.close();
+  document.body.dataset.print=active;
+  document.body.classList.add('printing-cv');
+  cv.setAttribute('open','');
+  window.addEventListener('afterprint',()=>{
+    document.body.classList.remove('printing-cv');
+    delete document.body.dataset.print;
+    document.title=oldTitle;
+    cv.close();
+    cv.showModal();
+  },{once:true});
+  window.print();
+});
+
+/* Zoom sertifikat */
+const dlg=document.getElementById('lightbox');
+const big=dlg.querySelector('img');
+document.querySelectorAll('[data-zoom]').forEach(el=>{
+  el.addEventListener('click',()=>{
+    big.src=el.dataset.zoom;
+    big.alt=el.dataset.alt||'';
+    big.classList.remove('full');
+    dlg.showModal();
+  });
+});
+big.addEventListener('click',()=>big.classList.toggle('full'));
+dlg.querySelector('.close').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+
+/* Total sertifikat (pojok kanan atas) + nomor "1 / total" di foto */
+(function(){
+  const certs=[...document.querySelectorAll('.certs .cert')];
+  const total=certs.length;
+  document.getElementById('certCount').textContent=total;
+  certs.forEach((c,i)=>{
+    const thumb=c.querySelector('.thumb');
+    const old=thumb.querySelector('.cert-badge');
+    if(old)old.remove();
+    const b=document.createElement('span');
+    b.className='cert-badge';
+    b.innerHTML='<b>'+(i+1)+'</b> / '+total;
+    thumb.appendChild(b);
+  });
+})();
+
+/* Filter proyek */
+const fbtns=document.querySelectorAll('.filters button');
+const pcards=[...document.querySelectorAll('.projects .card')];
+/* Kategori filter otomatis diambil dari tag tiap kartu */
+pcards.forEach(c=>{
+  const cats=new Set();
+  c.querySelectorAll('.tags li').forEach(li=>{
+    const t=li.textContent.toLowerCase();
+    if(t.includes('web')||t.includes('node'))cats.add('web');
+    if(t.includes('ui/ux')||t.includes('interface'))cats.add('uiux');
+    if(t.includes('data'))cats.add('data');
+    if(t.includes('machine learning'))cats.add('ml');
+    if(t.includes('natural language')||t.includes('nlp'))cats.add('nlp');
+  });
+  c.dataset.cat=[...cats].join(' ');
+});
+function applyFilter(cat){
+  const shown=pcards.filter(c=>cat==='all'||c.dataset.cat.split(' ').includes(cat));
+  pcards.forEach(c=>{c.hidden=!shown.includes(c);});
+  const total=String(shown.length).padStart(2,'0');
+  shown.forEach((c,i)=>{
+    const badge=c.querySelector('.badge');
+    badge.innerHTML='<b>'+String(i+1).padStart(2,'0')+'</b> / '+total;
+    c.querySelector('.body').prepend(badge);
+  });
+}
+fbtns.forEach(b=>b.addEventListener('click',()=>{
+  fbtns.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  applyFilter(b.dataset.filter);
+}));
+applyFilter('all');
+
+/* Detail & zoom proyek */
+const pm=document.getElementById('projModal');
+const pmImg=pm.querySelector('.pm-img');
+const pmBody=pm.querySelector('.pm-body');
+pcards.forEach(card=>{
+  const thumb=card.querySelector('.thumb');
+  const open=()=>{
+    const img=thumb.querySelector('img');
+    pmImg.innerHTML='';
+    if(img){
+      const bigImg=document.createElement('img');
+      bigImg.src=img.src;
+      bigImg.alt=img.alt;
+      bigImg.addEventListener('click',()=>bigImg.classList.toggle('full'));
+      pmImg.appendChild(bigImg);
+    }
+    const h=document.createElement('h3');
+    h.textContent=card.querySelector('h3').textContent;
+    const p=document.createElement('p');
+    p.textContent=card.querySelector('p').textContent.replace(/[ \t]+/g,' ').replace(/\s*\n\s*/g,'\n').trim();
+    pmBody.replaceChildren(h,p,card.querySelector('.tags').cloneNode(true));
+    pm.showModal();
+    pm.scrollTop=0;
+  };
+  thumb.setAttribute('role','button');
+  thumb.tabIndex=0;
+  thumb.setAttribute('aria-label','Lihat detail: '+card.querySelector('h3').textContent);
+  thumb.addEventListener('click',open);
+  thumb.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+});
+pm.querySelector('.close').addEventListener('click',()=>pm.close());
+pm.addEventListener('click',e=>{if(e.target===pm)pm.close();});
+</script>
+</body>
+</html>
