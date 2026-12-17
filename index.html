@@ -155,6 +155,13 @@ dialog#projModal::backdrop{background:rgba(10,12,40,.85)}
 #projModal .pm-body p{margin:0 0 18px;color:var(--muted);font-size:16px}
 #projModal .pm-body .tags{margin:0}
 
+/* Tombol Demo & Lihat kode di pop-up proyek */
+#projModal .pm-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.pm-link{display:inline-flex;align-items:center;gap:8px;padding:8px 20px;border-radius:999px;border:2px solid var(--ink);font-weight:600;font-size:14px;text-decoration:none}
+.pm-link.demo{background:var(--pink);border-color:var(--pink);color:#fff}
+.pm-link:hover{filter:brightness(1.1);text-decoration:underline}
+.pm-link svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
 /* 4 & 6. Timeline */
 .tl-group{font:700 18px "Instrument Sans",sans-serif;margin:0 0 22px}
 .timeline{border-left:3px solid var(--line);margin-left:6px}
@@ -225,6 +232,15 @@ footer{background:var(--pink);color:#fff;padding:44px 0 28px;font-size:15px}
 .social{display:flex;gap:16px}
 .social svg{width:22px;height:22px;display:block;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .copy{margin-top:28px;padding-top:22px;border-top:1px solid rgba(255,255,255,.35);opacity:.9;font-size:14px}
+
+/* Rata kanan-kiri */
+.hero p.lead,.about p,#pengalaman .item li,.connect .text>p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+
+/* Tombol kembali ke atas */
+.to-top{position:fixed;right:20px;bottom:calc(env(safe-area-inset-bottom,0px) + 20px);z-index:6;width:50px;height:50px;padding:0;border:0;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#1d2150;cursor:pointer;box-shadow:0 8px 20px rgba(10,12,40,.3);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .25s,transform .25s,visibility .25s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+footer{padding-bottom:88px}
 
 /* Pop-up CV */
 body:has(#cvModal[open]){overflow:hidden}
@@ -334,6 +350,28 @@ section{padding:52px 0}
 .foot ul{flex-wrap:wrap}
 .cert-total{position:static;display:inline-flex;margin-top:14px}
 }
+/* Ponsel: ringkas, mirip laptop, teks tetap terbaca */
+@media (max-width:760px){
+/* menu: satu baris yang bisa digeser, tombol tema di kanan nama */
+nav .wrap{position:relative;display:block;padding-top:10px;padding-bottom:6px}
+nav b{display:block;font-size:clamp(14px,4.4vw,17px);line-height:38px;padding-right:48px}
+nav ul{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;padding:6px 0;scrollbar-width:none}
+nav li:has(.theme-btn){position:absolute;top:10px;right:24px}
+/* pembuka: judul di kiri, foto kecil di kanan */
+.hero{padding:28px 0 44px}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:0 10px}
+.hero .wrap>div:first-child{display:contents}
+.hero h1{flex:1;font-size:clamp(24px,8vw,34px)}
+.hero .photo{order:0;width:34%;max-width:200px;margin-right:14px}
+.hero p.role,.hero p.lead,.hero .btn{order:1}
+.hero p.role{flex-basis:100%;margin-top:18px}
+.hero p.lead{flex-basis:100%;margin-bottom:22px}
+.hero .btn{margin:0 0 10px}
+/* filter proyek: satu baris yang bisa digeser */
+.filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.filters button{flex:none}
+.certs{grid-template-columns:1fr}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -341,6 +379,7 @@ section{padding:52px 0}
 
 <!-- Kumpulan ikon -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></symbol>
 <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
 <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
 <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
@@ -439,142 +478,141 @@ Saya terbiasa bekerja secara terstruktur, suka mempelajari teknologi baru, dan s
 
 <div class="projects">
 
-<article class="card" data-cat="data web">
+<article class="card" data-cat="data web" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Tambahkan gambar proyek</span><img src="analisis-bigdata.png" alt="Web Analisis Big Data untuk COVID-19" onerror="this.remove()"><span class="badge">01 / 03</span></div>
 <div class="body"><h3>Web Analisis Big Data untuk COVID&#8209;19</h3>
 <p>Menyajikan visualisasi data persebaran COVID-19 di Indonesia melalui pemetaan geografis untuk memberikan gambaran distribusi kasus berdasarkan wilayah secara informatif dan mudah dipahami.</p>
 <ul class="tags"><li>Data Analysis</li><li class="alt">Data Visualization</li></ul></div>
 </article>
 
-<article class="card" data-cat="web">
+<article class="card" data-cat="web" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Search Engine Pencarian Buku Sederhana</span><img src="Search-Engine-Pencarian-Buku-Sederhana.png" alt="Judul Proyek 2" onerror="this.remove()"><span class="badge">02 / 03</span></div>
 <div class="body"><h3>Online Book Search & Recommendation System</h3>
 <p>Aplikasi berbasis web yang dirancang untuk memudahkan pengguna dalam mencari, menemukan, dan menjelajahi berbagai rekomendasi buku. Dilengkapi dengan fitur pencarian buku serta pengaturan jumlah rekomendasi yang ditampilkan, aplikasi ini menyediakan tampilan informasi buku secara interaktif dan memudahkan pengguna dalam menemukan bacaan sesuai minat.</p>
 <ul class="tags"><li class="alt">Natural Language Processing</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Polres Bangkalan News Portal Development</span><img src="Polres-Bangkalan-News-Portal-Development.png" alt="Judul Proyek 3" onerror="this.remove()"><span class="badge">03 / 03</span></div>
 <div class="body"><h3>Polres Bangkalan News Portal Development</h3>
 <p>Proyek pengembangan website portal berita Polres Bangkalan yang bertujuan menyediakan media informasi dan publikasi kegiatan kepolisian kepada masyarakat. Website ini dilengkapi dengan berbagai fitur, seperti halaman berita, indeks berita, galeri, video, agenda, forum, serta informasi profil instansi. 
-   Pengembangan proyek ini memberikan pengalaman dalam membangun dan mengelola website sebagai sarana penyampaian informasi digital yang informatif dan mudah diakses..</p>
+   Pengembangan proyek ini memberikan pengalaman dalam membangun dan mengelola website sebagai sarana penyampaian informasi digital yang informatif dan mudah diakses.</p>
 <ul class="tags"><li>Web Developer</li><li class="alt">UI/UX Design</li></ul></div>
 </article>
 
-<article class="card" data-cat="web">
+<article class="card" data-cat="web" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Pengembangan Website Statis dengan Manajemen Proyek Modern</span><img src="Pengembangan-Website-Statis-dengan-Manajemen-Proyek-Modern.jpeg" alt="Judul Proyek 4" onerror="this.remove()"><span class="badge">04 / 07</span></div>
 <div class="body"><h3>Pengembangan Website Statis dengan Manajemen Proyek Modern</h3>
-<p>mengembangkan sebuah website statis bertema kecantikan menggunakan teknologi modern. Menggunakan tools seperti Jira untuk manajemen proyek, GitHub untuk kolaborasi kode, serta Netlify untuk hosting dan deployment,menciptakan website dengan struktur rapi dan tampilan menarik. 
+<p>Mengembangkan sebuah website statis bertema kecantikan menggunakan teknologi modern. Menggunakan tools seperti Jira untuk manajemen proyek, GitHub untuk kolaborasi kode, serta Netlify untuk hosting dan deployment, menciptakan website dengan struktur rapi dan tampilan menarik. 
   Proyek ini tidak hanya meningkatkan pemahaman tentang pengembangan web menggunakan HTML, CSS, dan JavaScript, tetapi juga memperkuat kemampuan kerja sama dalam mengelola alur kerja digital secara profesional. Secara keseluruhan, proyek ini memberikan pengalaman berharga dalam penerapan konsep manajemen proyek perangkat lunak yang efisien, 
   menghasilkan website yang fungsional, responsif, dan siap diakses oleh pengguna secara online.</p>
 <ul class="tags"><li class="alt">Web Developer</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">makeup-imk.png</span><img src="makeup-imk.png" alt="Judul Proyek 5" onerror="this.remove()"><span class="badge">05 / 07</span></div>
-<div class="body"><h3>website rekomendasi makeup untuk pemula</h3>
-<p>Pengembangan website rekomendasi makeup secara mandiri, mencakup perancangan UI/UX dan front-end untuk memudahkan pengguna menemukan produk sesuai kebutuhan yang di pilih.</p>
+<div class="body"><h3>Website Rekomendasi Makeup untuk Pemula</h3>
+<p>Pengembangan website rekomendasi makeup secara mandiri, mencakup perancangan UI/UX dan front-end untuk memudahkan pengguna menemukan produk sesuai kebutuhan yang dipilih.</p>
 <ul class="tags"><li>UI/UX Design</li><li>Web Developer</li></ul></div>
 </article>
 
-<article class="card" data-cat="web">
+<article class="card" data-cat="web" data-demo="" data-code="">
 <div class="thumb"><span class="ph">asrama-utm.pngk</span><img src="asrama-utm.png" alt="Judul Proyek 6" onerror="this.remove()"><span class="badge">06 / 07</span></div>
 <div class="body"><h3>Website Management System di Asrama Mahasiswa Universitas Trunodjoyo</h3>
 <p>Website Management System pada Asrama Mahasiswa merupakan website yang mendigitalisasi absensi dan otomatis merekap hasil absensi yang telah dilakukan pada setiap kegiatan yang diadakan oleh Asrama Mahasiswa dengan menggunakan teknologi Qr-Code. Selain itu kami mengembangkan website ini yang dapat melakukan keputusan untuk dilakukannya evaluasi pada warga Asrama Mahasiswa setiap semester, 
-  dalam hal ini Sistem Pendukung Keputusan (SPK) yang dibuat harapannya dapat mempermudah pengurus dalam melakukan keputusan. Tujuan kami membangun website ini untuk membantu, mempermudah, dan memudahkan warga atau pengurus Asrama Mahasiswa dalam melakukan menejemen dalam setiap kegiatan.</p>
+  dalam hal ini Sistem Pendukung Keputusan (SPK) yang dibuat harapannya dapat mempermudah pengurus dalam melakukan keputusan. Tujuan kami membangun website ini untuk membantu, mempermudah, dan memudahkan warga atau pengurus Asrama Mahasiswa dalam melakukan manajemen dalam setiap kegiatan.</p>
 <ul class="tags"><li class="alt">Web Developer</li><li>UI/UX Design</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Treats by zhullvita's</span><img src="toko-kue-imk.png" alt="Judul Proyek 7" onerror="this.remove()"><span class="badge">07 / 07</span></div>
-<div class="body"><h3>website toko kue sederhana</h3>
-<p>Pengembangan website rekomendasi kue secara mandiri, mencakup perancangan UI/UX dan front-end untuk memudahkan pengguna menemukan produk sesuai kebutuhan yang di pilih.</p>
+<div class="body"><h3>Website Toko Kue Sederhana</h3>
+<p>Pengembangan website rekomendasi kue secara mandiri, mencakup perancangan UI/UX dan front-end untuk memudahkan pengguna menemukan produk sesuai kebutuhan yang dipilih.</p>
 <ul class="tags"><li>UI/UX Design</li><li>Web Developer</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Website Resmi Desa Brakas Dejeh</span><img src="web-kkn.png" alt="Judul Proyek 8" onerror="this.remove()"><span class="badge">07 / 08</span></div>
 <div class="body"><h3>Website Resmi Desa Brakas Dejeh</h3>
 <p>Pengembangan website resmi Desa Brakas Dejeh sebagai media informasi dan publikasi digital untuk memperkenalkan profil, potensi, kegiatan, serta informasi pelayanan desa. Proyek ini bertujuan mendukung transformasi digital desa dan meningkatkan kemudahan akses informasi bagi masyarakat.</p>
 <ul class="tags"><li>Data Analysis</li><li>Web Developer</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">PENGEMBANGAN SISTEM INFORMASI E-TOURISM UNTUK PENCARIAN AKOMODASI DAN REKOMENDASI WISATA DI WILAYAH YOGYAKARTA</span><img src="jogja-rpl.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">08 / 09</span></div>
 <div class="body"><h3>Pengembangan Sistem Informasi E-TOURISM Untuk Pencarian Akomodasi dan Rekomendasi Wisata di Wilayah Yogyakarta</h3>
-<p>sebuah platform informasi dan rekomendasi wisata, akomodasi, dan kuliner di Yogyakarta. Sistem ini merupakan solusi inovatif yang dikembangkan untuk menyediakan informasi yang terintegrasi dan efisien bagi para wisatawan.
+<p>Sebuah platform informasi dan rekomendasi wisata, akomodasi, dan kuliner di Yogyakarta. Sistem ini merupakan solusi inovatif yang dikembangkan untuk menyediakan informasi yang terintegrasi dan efisien bagi para wisatawan.
 Sistem ini dirancang untuk memberikan informasi lengkap mengenai destinasi wisata, kuliner, dan akomodasi di Yogyakarta, termasuk deskripsi tempat, galeri foto, petunjuk arah, rekomendasi destinasi berikutnya serta ulasan dari pengguna lain.</p>
 <ul class="tags"><li>UI/UX Design</li><li>Web Developer</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Cinema Ticket Booking Website</span><img src="Cinema-Ticket-Booking-Website.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
-<div class="body"><h3>Cinema Ticket Booking Website.</h3>
+<div class="body"><h3>Cinema Ticket Booking Website</h3>
 <p>Pengembangan website pemesanan tiket bioskop yang memungkinkan pengguna melihat daftar film, memilih jadwal tayang, menentukan kursi, serta melihat informasi harga tiket melalui antarmuka yang interaktif dan responsif.</p>
 <ul class="tags"><li>Web Developer</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Mobile Banking Interface Design</span><img src="Mobile-Banking-Interface-Design.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
 <div class="body"><h3>Mobile Banking Interface Design</h3>
 <p>Perancangan antarmuka aplikasi mobile banking yang mencakup halaman beranda, fitur transfer antarbank, serta riwayat transaksi. Proyek ini berfokus pada kemudahan navigasi, penyajian informasi keuangan, dan pengalaman pengguna dalam melakukan transaksi digital.</p>
 <ul class="tags"><li>UI/UX Design</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Customer Segmentation Dashboard</span><img src="Customer-Segmentation-Dashboard.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
 <div class="body"><h3>Customer Segmentation Dashboard</h3>
-<p>Membuat dashboard Excel interaktif untuk memantau pendapatan, laba, produk terlaris, wilayah, dan tren bulanan, menggunakan data simulasi.Customer Data Analysis & Segmentation
-Menganalisis perilaku 4.324 pelanggan ritel online dengan metode RFM dan K-Means, lalu menyajikan 4 segmen pelanggan dalam dashboard interaktif. Menemukan bahwa 16,3% pelanggan menyumbang 64,6% pendapatan.
-Python, pandas, scikit-learn, JavaScript ·</p>
+<p>Menganalisis perilaku 4.324 pelanggan ritel online dengan metode RFM dan K-Means menggunakan Python, pandas, dan scikit-learn, lalu menyajikan 4 segmen pelanggan dalam dashboard interaktif berbasis JavaScript. Hasilnya, 16,3% pelanggan menyumbang 64,6% pendapatan.</p>
 <ul class="tags"><li>Data Analysis</li><li>Data Visualization</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Food Delivery Mobile App</span><img src="Food-Delivery-Mobile-App.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
 <div class="body"><h3>Food Delivery Mobile App</h3>
-<p>Food Delivery Mobile App (UI/UX Design)
-Merancang prototipe interaktif 7 layar untuk aplikasi pesan antar makanan, mencakup pencarian restoran, pemilihan menu, keranjang, checkout, dan status pesanan.</p>
+<p>Merancang prototipe interaktif 7 layar untuk aplikasi pesan antar makanan, mencakup pencarian restoran, pemilihan menu, keranjang, checkout, dan status pesanan.</p>
 <ul class="tags"><li>UI/UX Design</li><li>Web Developer</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Job Portal & Recruitment Management System</span><img src="jobconnect.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
 <div class="body"><h3>Job Portal & Recruitment Management System</h3>
 <p>Developed a full-stack recruitment platform that connects job seekers with companies. Implemented multi-role authentication, job listings, application tracking, company management, and recruitment dashboards using Node.js and MySQL.</p>
 <ul class="tags"><li>Node.js</li><li>UI/UX Design</li><li>Web Developer</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">klasifikasi obesitas menggunakan Machine Learning, dengan dataset Obesity Dataset dan notebook Python</span><img src="klasifikasi-obesitas-menggunakan-Machine Learning-dengan-dataset-Obesity-Dataset-dan-notebook-Python.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
-<div class="body"><h3>klasifikasi obesitas menggunakan Machine Learning, dengan dataset Obesity Dataset dan notebook Python</h3>
+<div class="body"><h3>Klasifikasi Obesitas Menggunakan Machine Learning dengan Obesity Dataset dan Python</h3>
 <p>Mengembangkan proyek klasifikasi obesitas menggunakan algoritma Machine Learning dengan memanfaatkan Obesity Dataset dan Python. Proyek ini berfokus pada pengolahan data, analisis karakteristik dataset, serta penerapan model klasifikasi untuk memprediksi kategori obesitas berdasarkan sejumlah atribut individu.</p>
 <ul class="tags"><li>Data Analytics</li><li>Machine Learning</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Dashboard Analisis Penjualan UMKM</span><img src="Dashboard-Analisis-Penjualan-UMKM.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
 <div class="body"><h3>Dashboard Analisis Penjualan UMKM</h3>
 <p>Membangun dashboard analisis penjualan UMKM dengan Python, SQL, dan Power BI menggunakan 9.131 transaksi simulasi, untuk memantau penjualan, keuntungan, produk terlaris, dan tren bulanan.</p>
 <ul class="tags"><li>Data Analytics</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">klasifikasi bunga Iris </span><img src="klasifikasi-bunga-Iris.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
-<div class="body"><h3>klasifikasi bunga Iris</h3>
-<p>program ini mengajari komputer mengenali jenis bunga Iris (setosa, versicolor, atau virginica) dari 4 ukuran bunga, yaitu panjang dan lebar kelopak (sepal) serta mahkota (petal).
-  cara kerjanya : Data: 150 bunga yang sudah diketahui jenisnya, diambil dari dataset bawaan scikit-learn.
+<div class="body"><h3>Klasifikasi Bunga Iris</h3>
+<p>Program ini mengajari komputer mengenali jenis bunga Iris (setosa, versicolor, atau virginica) dari 4 ukuran bunga, yaitu panjang dan lebar kelopak (sepal) serta mahkota (petal).
+  Cara kerjanya:
+Data: 150 bunga yang sudah diketahui jenisnya, diambil dari dataset bawaan scikit-learn.
 Split data: 80% data dipakai untuk melatih model dan 20% untuk mengujinya. Data uji berfungsi seperti soal ujian yang belum pernah dilihat model.
 Model: KNN menebak jenis bunga dengan melihat 5 bunga yang ukurannya paling mirip. Decision Tree menebak lewat serangkaian pertanyaan ya/tidak, misalnya "apakah petal length kurang dari 2,5?".
 Evaluasi: akurasi dihitung dari berapa persen tebakan yang benar pada data uji. Confusion matrix menunjukkan bunga jenis mana yang tertukar.
-Prediksi: model terbaik dipakai untuk menebak bunga baru.Hasil: KNN 100% dan Decision Tree 93,33%. Akurasi setinggi ini wajar karena dataset Iris memang kecil dan mudah dipisahkan.
+Prediksi: model terbaik dipakai untuk menebak bunga baru.
+Hasil: KNN 100% dan Decision Tree 93,33%. Akurasi setinggi ini wajar karena dataset Iris memang kecil dan mudah dipisahkan.
 </p>
 <ul class="tags"><li>Machine Learning</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">regresi prediksi harga rumah</span><img src="regresi-prediksi-harga-rumah.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
-<div class="body"><h3>regresi prediksi harga rumah</h3>
+<div class="body"><h3>Regresi Prediksi Harga Rumah</h3>
 <p>Project ini membangun model untuk memprediksi harga rumah (dalam juta Rupiah) berdasarkan luas tanah, luas bangunan, jumlah kamar, dan jarak ke pusat kota.Jenis masalah: Regresi (supervised learning).
 Dataset: 500 data rumah sintetis yang dibuat otomatis dengan Python (NumPy dan Pandas) untuk keperluan latihan.Metode:Data dibagi menjadi 80% data latih dan 20% data uji.
 Model yang digunakan adalah Linear Regression dan Random Forest Regressor.Evaluasi memakai R² (koefisien determinasi) dan MAE (Mean Absolute Error), serta grafik harga asli vs prediksi.
@@ -583,9 +621,9 @@ Kesimpulan: Linear Regression paling cocok karena data dibuat dengan hubungan li
 <ul class="tags"><li>Machine Learning</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">klasifikasi teks deteksi SMS spam berbahasa Indonesia </span><img src="klasifikasi-teks-deteksi-SMS-spam-berbahasa-Indonesia.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
-<div class="body"><h3>klasifikasi teks deteksi SMS spam berbahasa Indonesia</h3>
+<div class="body"><h3>Klasifikasi Teks Deteksi SMS Spam Berbahasa Indonesia</h3>
 <p>Project ini membangun model machine learning untuk mendeteksi apakah sebuah pesan berbahasa Indonesia termasuk spam atau bukan spam, berdasarkan kata-kata yang ada di dalam pesan.
 Jenis masalah: Klasifikasi teks (supervised learning).
 Dataset: 50 pesan buatan sendiri (25 spam dan 25 bukan spam).
@@ -594,14 +632,14 @@ Data dibagi menjadi 80% data latih dan 20% data uji.
 Teks diubah menjadi angka dengan TF-IDF.
 Model yang digunakan adalah Naive Bayes dan Logistic Regression.
 Evaluasi memakai akurasi, classification report, dan confusion matrix.
-Hasil: Kedua model mencapai akurasi 100% pada data uji, dan model dapat memprediksi pesan baru dengan benar.
+Hasil: Kedua model mencapai akurasi 100% pada data uji, dan model dapat memprediksi pesan baru dengan benar. Karena datanya hanya 50 pesan, hasil ini perlu diuji ulang dengan data yang lebih banyak.
 Kesimpulan: Kata-kata seperti "gratis", "klik", "hadiah", dan "pinjaman" menjadi ciri kuat pesan spam sehingga mudah dikenali model.</p>
 <ul class="tags"><li class="alt">Machine Learning</li></ul></div>
 </article>
 
-<article class="card" data-cat="data">
+<article class="card" data-cat="data" data-demo="" data-code="">
 <div class="thumb"><span class="ph">clustering segmentasi pelanggan dengan K-Means</span><img src="clustering-segmentasi-pelanggan-dengan-K-Means.png" alt="Judul Proyek 9" onerror="this.remove()"><span class="badge">10 / 10</span></div>
-<div class="body"><h3>clustering segmentasi pelanggan dengan K-Means.</h3>
+<div class="body"><h3>Clustering Segmentasi Pelanggan dengan K-Means</h3>
 <p>Project ini membangun model machine learning untuk mengelompokkan pelanggan toko ke dalam beberapa segmen berdasarkan pendapatan tahunan dan skor belanja, tanpa menggunakan label.
 Jenis masalah: Clustering (unsupervised learning).
 Dataset: 300 data pelanggan sintetis yang dibuat otomatis dengan Python (NumPy dan Pandas).
@@ -615,28 +653,28 @@ Kesimpulan: K-Means berhasil memisahkan pelanggan ke dalam segmen yang jelas, se
 <ul class="tags"><li>Machine Learning</li></ul></div>
 </article>
 
-<article class="card" data-cat="data web">
+<article class="card" data-cat="data web" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Tambahkan gambar proyek</span><img src="Analisis-Sentimen-Ulasan-Produk-Berbahasa-Indonesia.png" alt="Analisis Sentimen Ulasan Produk Berbahasa Indonesia" onerror="this.remove()"><span class="badge">01 / 03</span></div>
 <div class="body"><h3>Analisis Sentimen Ulasan Produk Berbahasa Indonesia</h3>
 <p>Proyek ini merupakan analisis sentimen menggunakan algoritma Linear Support Vector Machine (SVM) dan Logistic Regression untuk mengklasifikasikan data teks ke dalam kategori sentimen positif dan negatif. Proyek ini menerapkan pembobotan kata menggunakan TF-IDF serta mengevaluasi performa model melalui Confusion Matrix. Selain itu, proyek ini menganalisis kata-kata yang paling berpengaruh terhadap hasil klasifikasi menggunakan koefisien Logistic Regression.</p>
 <ul class="tags"><li>Machine Learning</li><li class="alt">Natural Language Processing</li></ul></div>
 </article>
 
-<article class="card" data-cat="data web">
+<article class="card" data-cat="data web" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Tambahkan gambar proyek</span><img src="Chatbot-FAQ-Akademik-NLP.png" alt="Chatbot FAQ Akademik Berbahasa Indonesia" onerror="this.remove()"><span class="badge">01 / 03</span></div>
 <div class="body"><h3>Chatbot FAQ Akademik Berbahasa Indonesia</h3>
-<p>Membangun chatbot FAQ akademik berbahasa Indonesia menggunakan Python, TF-IDF, dan cosine similarity dengan akurasi 86,1% pada data uji simulasi.Chatbot yang menjawab pertanyaan mahasiswa seputar KRS, UKT, cuti, skripsi, dan layanan kampus lainnya. Pertanyaan diproses dengan normalisasi kata gaul, penghapusan stopword, dan stemming, lalu dicocokkan dengan topik FAQ menggunakan TF-IDF dan cosine similarity. Akurasi top-1 mencapai 86,1% pada 36 pertanyaan uji, dan seluruh pertanyaan di luar topik berhasil ditolak. Datanya fiktif dan ditulis sendiri.</p>
+<p>Membangun chatbot FAQ akademik berbahasa Indonesia menggunakan Python, TF-IDF, dan cosine similarity dengan akurasi 86,1% pada data uji simulasi. Chatbot yang menjawab pertanyaan mahasiswa seputar KRS, UKT, cuti, skripsi, dan layanan kampus lainnya. Pertanyaan diproses dengan normalisasi kata gaul, penghapusan stopword, dan stemming, lalu dicocokkan dengan topik FAQ menggunakan TF-IDF dan cosine similarity. Akurasi top-1 mencapai 86,1% pada 36 pertanyaan uji, dan seluruh pertanyaan di luar topik berhasil ditolak. Datanya fiktif dan ditulis sendiri.</p>
 <ul class="tags"><li class="alt">Natural Language Processing</li></ul></div>
 </article>
 
-<article class="card" data-cat="data web">
+<article class="card" data-cat="data web" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Tambahkan gambar proyek</span><img src="Named-Entity-Recognition-(NER)-Berita-Berbahasa-Indonesia-dengan-CRF.png" alt="Named Entity Recognition (NER) Berita Berbahasa Indonesia dengan CRF" onerror="this.remove()"><span class="badge">01 / 03</span></div>
 <div class="body"><h3>Named Entity Recognition (NER) Berita Berbahasa Indonesia dengan CRF</h3>
 <p>NER Berita Berbahasa Indonesia (CRF) adalah program yang membaca kalimat berita lalu menandai nama orang, organisasi, lokasi, tanggal, dan nominal uang secara otomatis. Modelnya CRF, dibandingkan dengan baseline pencocokan kamus. Hasilnya micro F1 0,836 untuk CRF dan 0,282 untuk kamus pada data uji yang namanya belum pernah dilihat model. Datanya sintetis buatan sendiri.</p>
 <ul class="tags"><li>Natural Language Processing</li><li class="alt">Machine Learning</li></ul></div>
 </article>
 
-<article class="card" data-cat="data web">
+<article class="card" data-cat="data web" data-demo="" data-code="">
 <div class="thumb"><span class="ph">Pencarian Kalimat Sumber untuk Deteksi Plagiarisme Berbahasa Indonesia</span><img src="Pencarian-Kalimat-Sumber-untuk-Deteksi-Plagiarisme-Berbahasa-Indonesia.png" alt="Pencarian Kalimat Sumber untuk Deteksi Plagiarisme Berbahasa Indonesia" onerror="this.remove()"><span class="badge">01 / 03</span></div>
 <div class="body"><h3>Pencarian Kalimat Sumber untuk Deteksi Plagiarisme Berbahasa Indonesia</h3>
 <p>Sistem NLP yang menemukan kalimat asli di dalam korpus dari sebuah kalimat yang sudah disamarkan (typo, sinonim, buang kata, acak urutan, parafrase berat). Enam metode kemiripan dibandingkan: Jaccard, BM25, TF-IDF kata, TF-IDF karakter, LSA, dan Hibrida. TF-IDF karakter terbaik dengan Top-1 0,981 dan MRR 0,988. Datanya sintetis, jadi hasilnya perlu diuji ulang pada teks nyata.</p>
@@ -691,7 +729,7 @@ Kesimpulan: K-Means berhasil memisahkan pelanggan ke dalam segmen yang jelas, se
 
 <article class="cert">
 <button class="thumb" data-zoom="sertifikat-toefl-aurel.png" data-alt="Sertifikat Nama Sertifikat 3"><img src="sertifikat-toefl-aurel.png" alt="Sertifikat Nama Sertifikat 3" loading="lazy"></button>
-<div class="info"><h3>Test of English for Academic purposes (TEAP)</h3><p>Test of English for Academic purposes (TEAP) · 2026</p>
+<div class="info"><h3>Test of English for Academic purposes (TEAP)</h3><p>2026</p>
 <button class="view" data-zoom="sertifikat-toefl-aurel.png" data-alt="Sertifikat Nama Sertifikat 3">Lihat sertifikat</button></div>
 </article>
 
@@ -730,8 +768,8 @@ Kesimpulan: K-Means berhasil memisahkan pelanggan ke dalam segmen yang jelas, se
 <section id="kontak"><div class="wrap"><div class="connect">
 <div class="text">
 <div class="sec-title"><h1>Let's connect</h1><p>Let's build something meaningful.</p></div>
-<p>I am open to employment opportunities, internships, and collaborations in web development, data processing, and information technology.</p>
-<p>If you have a project or a vacancy in mind, please do not hesitate to contact me. I would welcome the conversation ✨</p>
+<p lang="en">I am open to employment opportunities, internships, and collaborations in web development, data processing, and information technology.</p>
+<p lang="en">If you have a project or a vacancy in mind, please do not hesitate to contact me. I would welcome the conversation ✨</p>
 </div>
 <div class="contact-card">
 <div class="contact-row"><svg aria-hidden="true"><use href="#i-mail"/></svg>
@@ -767,6 +805,8 @@ Kesimpulan: K-Means berhasil memisahkan pelanggan ke dalam segmen yang jelas, se
 </div>
 <div class="copy">© 2026 Aurellia Zhullvita Amanullah. Hak cipta dilindungi.</div>
 </div></footer>
+
+<button type="button" class="to-top" id="toTop" aria-label="Kembali ke atas" title="Kembali ke atas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 
 <!-- Pop-up zoom sertifikat -->
 <dialog id="lightbox" aria-label="Pratinjau sertifikat">
@@ -879,6 +919,11 @@ themeBtn.addEventListener('click',()=>{
   setTheme(t);
   try{localStorage.setItem('tema',t);}catch(e){}
 });
+
+/* Tombol kembali ke atas: muncul saat footer terlihat */
+const toTop=document.getElementById('toTop');
+new IntersectionObserver(([e])=>toTop.classList.toggle('show',e.isIntersecting)).observe(document.querySelector('footer'));
+toTop.addEventListener('click',()=>window.scrollTo({top:0}));
 
 /* Pop-up CV */
 /* Isi dengan ID file di Google Drive (bagian di antara /d/ dan /view pada link).
@@ -1008,6 +1053,20 @@ pcards.forEach(card=>{
     const p=document.createElement('p');
     p.textContent=card.querySelector('p').textContent.replace(/[ \t]+/g,' ').replace(/\s*\n\s*/g,'\n').trim();
     pmBody.replaceChildren(h,p,card.querySelector('.tags').cloneNode(true));
+    /* Tombol hanya muncul jika tautannya diisi */
+    const links=document.createElement('div');
+    links.className='pm-links';
+    [['demo','Demo','#i-external'],['code','Lihat kode','#i-github']].forEach(([key,label,icon])=>{
+      const url=(card.dataset[key]||'').trim();
+      if(!/^https?:\/\//i.test(url))return;
+      const a=document.createElement('a');
+      a.className='pm-link '+key;
+      a.href=url;a.target='_blank';a.rel='noopener';
+      a.innerHTML='<svg aria-hidden="true"><use href="'+icon+'"/></svg>';
+      a.append(label);
+      links.appendChild(a);
+    });
+    if(links.childElementCount)pmBody.appendChild(links);
     pm.showModal();
     pm.scrollTop=0;
   };
